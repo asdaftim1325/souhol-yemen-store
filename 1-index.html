@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مطحنة سهول اليمن | عسل وبهارات وقهوة يمنية - أبوظبي</title>
+<meta name="description" content="مطحنة سهول اليمن، أبوظبي - بني ياس سنتر. عسل وبهارات وقهوة ومنتجات يمنية. الطلب عبر واتساب.">
+<style>
+html{color-scheme:light}
+:root{--btn:#1B3D1F;--btnh:#2C5730;--card:#fff;--g:#1B3D1F;--g2:#2C5730;--gold:#D4AF37;--gold2:#C79A2E;--cream:#FAF9F6;--br:#5B3A29;--line:#EAE2D2;--soft:#F6F1E6;--ink:#3B2A1F}
+html[data-theme="dark"]{color-scheme:dark;--cream:#101410;--soft:#181D16;--line:#2A3326;--card:#171C15;--ink:#EDE9DC;--br:#CDBF9F;--g:#D3E5C4;--g2:#B7D3A4;--gold:#E3C05C;--gold2:#E9CE78;--btn:#2C5730;--btnh:#3A6B3E}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{padding:0 5vw}
+/* top strip */
+ .top{background:var(--btn);color:#F3EEDF;font-size:12.5px;padding:7px 5vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;letter-spacing:.2px}
+.top b{color:var(--gold);font-weight:700}
+.top span{display:flex;align-items:center;gap:7px}
+/* header */
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;box-shadow:0 2px 10px rgba(27,61,31,.04)}
+.hin{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:10px 5vw}
+.hin>nav{justify-self:start}
+.hin .logo{height:74px}
+nav{display:flex;gap:24px;font-weight:700;font-size:15.5px;color:var(--g)}
+nav a{padding:6px 2px;border-bottom:2px solid transparent;white-space:nowrap}
+nav a.on{border-color:var(--gold)}
+.hd{display:flex;align-items:center;gap:10px;justify-self:end}
+.icobtn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--g);display:grid;place-items:center;cursor:pointer;font-size:17px;position:relative}
+.icobtn:hover{background:var(--soft)}
+.icobtn i{position:absolute;top:-3px;inset-inline-start:-3px;background:var(--gold);color:#3A2A0A;font-style:normal;font-size:11px;font-weight:800;border-radius:50%;width:19px;height:19px;line-height:19px;text-align:center}
+.searchbar{display:none;align-items:center;gap:8px;border:1px solid var(--line);border-radius:26px;background:var(--cream);padding:0 14px;min-width:230px;height:42px}
+.searchbar input{border:0;background:none;padding:0;font:inherit;width:100%;outline:0;color:var(--ink);font-size:14px}
+/* notice */
+.sample{background:#FBF3D9;color:#6B5518;text-align:center;padding:6px 5vw;font-size:11.5px;border-bottom:1px solid #F0E3B4}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--btn);color:#fff;border:0;border-radius:30px;padding:11px 28px;font:inherit;font-weight:700;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--btnh)}
+.btn.gold{background:var(--gold);color:#33240A}.btn.gold:hover{background:var(--gold2);color:#fff}
+.btn.ghost{background:var(--card);color:var(--g);border:1px solid var(--g)}
+.btn.sm{padding:8px 14px;font-size:13.5px;width:100%;border-radius:24px}
+.btn.block{width:100%}
+/* hero */
+.hero{margin:22px 5vw 0;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;box-shadow:0 10px 30px rgba(27,61,31,.06)}
+.slide{display:none;grid-template-columns:1.05fr 1fr;align-items:center;min-height:400px}
+.slide.on{display:grid}
+.slide .tx{padding:34px 44px;text-align:center}
+.slide small{color:var(--gold2);font-weight:800;letter-spacing:2px;font-size:13px}
+.slide h1{margin:2px 0 6px;color:var(--g);font-size:52px;line-height:1.15;font-weight:800}
+.slide h1 em{font-style:normal;color:var(--gold2)}
+.slide p{margin:0 0 4px;color:var(--br);font-size:19px;font-weight:700}
+.slide p.q{color:#7A6A58;font-size:15px;font-weight:400;margin-bottom:18px}
+.slide .ph{height:100%;min-height:400px;object-fit:cover}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(27,61,31,.85);color:#fff;font-size:22px;cursor:pointer;z-index:5;display:grid;place-items:center}
+.arrow.r{inset-inline-end:14px}.arrow.l{inset-inline-start:14px}
+.dots{position:absolute;bottom:14px;inset-inline-start:50%;transform:translateX(50%);display:flex;gap:7px;z-index:5}
+.dots span{width:9px;height:9px;border-radius:50%;background:#D9D0BC;cursor:pointer}
+.dots span.on{background:var(--gold);width:22px;border-radius:6px}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 5vw 0}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 8px;text-align:center;font-weight:700;font-size:14px;color:var(--g)}
+.feat span{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#EFF3E8;color:var(--g2);font-size:20px;margin:0 auto 8px}
+/* headings */
+h2.s{text-align:center;color:var(--g);font-size:30px;margin:42px 0 6px;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:800}
+h2.s:before,h2.s:after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+h2.s:after{background:linear-gradient(90deg,var(--gold),transparent)}
+.sub{text-align:center;color:#8A7A68;font-size:14px;margin:0 0 20px}
+/* categories */
+.cats{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:14px}
+.cat{width:118px;text-align:center;font-weight:700;color:var(--g);font-size:14px}
+.cat .c{width:104px;height:104px;border-radius:50%;overflow:hidden;border:2px solid var(--line);background:var(--card);margin:0 auto 8px;box-shadow:0 6px 16px rgba(27,61,31,.08);transition:.2s}
+.cat:hover .c{border-color:var(--gold);transform:translateY(-3px)}
+.cat .c img{width:100%;height:100%;object-fit:cover}
+/* promos */
+.promos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.promo{border-radius:18px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:space-between;padding:22px 26px;min-height:190px;color:#fff}
+.promo.a{background:linear-gradient(105deg,#173519,#2C5730)}
+.promo.b{background:linear-gradient(105deg,rgba(27,61,31,.86),rgba(27,61,31,.35)),url('11-mandi-spice.png') center/cover}
+.promo h3{margin:0 0 4px;font-size:26px;color:#fff}
+.promo p{margin:0 0 14px;font-size:14.5px;color:#EDE6D4}
+.promo .cir{width:150px;height:150px;border-radius:50%;overflow:hidden;border:4px solid rgba(255,255,255,.35);flex:0 0 auto}
+.promo .cir img{width:100%;height:100%;object-fit:cover}
+/* national day */
+.nd{margin:30px 5vw 0;border-radius:18px;padding:26px 30px;background:linear-gradient(105deg,#0F2A13,#1B3D1F 55%,#2C5730);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.nd:before{content:"";position:absolute;inset-inline-start:-60px;top:-60px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.35),transparent 70%)}
+.nd h3{margin:0 0 6px;font-size:28px;color:var(--gold)}
+.nd p{margin:0;color:#EDE6D4;font-size:15px;max-width:640px}
+.nd .pill{background:rgba(255,255,255,.12);border:1px solid rgba(212,175,55,.55);color:#F6EBC8;border-radius:30px;padding:8px 18px;font-size:13px;font-weight:700}
+/* product cards */
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.grid.four{grid-template-columns:repeat(4,1fr)}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:center;position:relative;transition:.2s}
+.p:hover{box-shadow:0 10px 24px rgba(27,61,31,.1);transform:translateY(-2px)}
+.p .im{aspect-ratio:1/1;overflow:hidden;cursor:pointer;background:var(--soft)}
+.p .im img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.p:hover .im img{transform:scale(1.04)}
+.p .in{padding:11px 11px 13px}
+.p b{display:block;color:var(--g);font-size:15.5px;cursor:pointer;min-height:44px}
+.p .pr{font-size:12px;color:#8A7A68;margin:2px 0 9px}
+.p .heart{position:absolute;top:9px;inset-inline-start:9px;background:var(--card);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;line-height:28px;text-align:center;color:var(--br);cursor:pointer;font-size:15px;z-index:2}
+.p .heart.on{color:#C0392B}
+.p .new{position:absolute;top:9px;inset-inline-end:9px;background:var(--g);color:#fff;font-size:11.5px;border-radius:8px;padding:1px 9px;z-index:2}
+/* shop */
+.shop{display:grid;grid-template-columns:238px 1fr;gap:22px;margin-top:18px}
+.side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;align-self:start;position:sticky;top:110px}
+.side h4{margin:0 0 8px;color:var(--g);font-size:16px}
+.side label{display:flex;align-items:center;gap:8px;padding:5px 0;cursor:pointer;font-size:14.5px}
+.side hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;color:var(--br)}
+.chip.on{background:var(--btn);color:#fff;border-color:var(--btn)}
+/* detail */
+.crumb{padding:14px 5vw;color:#8A7A68;font-size:13.5px}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.det .big{border-radius:18px;overflow:hidden;aspect-ratio:1/1;border:1px solid var(--line);background:var(--card)}
+.det .big img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs img{width:78px;height:78px;object-fit:cover;border-radius:12px;border:2px solid var(--line);cursor:pointer}
+.thumbs img:hover{border-color:var(--gold)}
+.det h1{color:var(--g);font-size:34px;margin:0 0 4px;line-height:1.25}
+.pricebox{background:var(--soft);border:1px dashed var(--gold);border-radius:12px;padding:10px 14px;color:var(--br);font-weight:700;margin:14px 0}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:30px;background:var(--card)}
+.qty button{background:none;border:0;font-size:20px;width:42px;height:44px;cursor:pointer;color:var(--g)}
+.qty span{min-width:34px;text-align:center;font-weight:800}
+.tabs{display:flex;gap:8px;margin:30px 5vw 0}
+.tabs span{padding:9px 24px;border-radius:12px 12px 0 0;background:var(--soft);font-weight:700;cursor:pointer;font-size:14.5px}
+.tabs span.on{background:var(--gold);color:#33240A}
+.tabbox{margin:0 5vw;background:var(--card);border:1px solid var(--line);padding:20px;border-radius:0 0 16px 16px;font-size:15px}
+/* cart / checkout */
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;margin-top:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.box h3{margin:0 0 14px;color:var(--g);font-size:19px}
+.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.row img{width:64px;height:64px;object-fit:cover;border-radius:12px}
+.row .n{flex:1;font-weight:700;color:var(--g);font-size:14.5px}
+.row .x{background:none;border:0;color:#B23;cursor:pointer;font-size:18px}
+input.f,textarea.f,select.f{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;margin-bottom:11px;background:var(--cream);color:var(--ink);font-size:14.5px}
+label.lbl{display:block;font-size:13px;font-weight:700;color:var(--g);margin-bottom:4px}
+.note{font-size:13px;color:#8A7A68;margin:6px 0}
+.opt{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;cursor:pointer;background:var(--cream)}
+.opt.on{border-color:var(--gold);background:#FCF7E8;box-shadow:0 0 0 2px rgba(212,175,55,.18)}
+.opt b{color:var(--g);font-size:14.5px}
+.opt small{display:block;color:#8A7A68;font-size:12.5px}
+.eta{background:#EFF3E8;border:1px solid #DCE6CE;border-radius:12px;padding:12px 14px;margin:4px 0 14px}
+.eta b{color:var(--g)}
+.eta small{display:block;color:#6E7F60;font-size:12px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:18px}
+.about img{border-radius:220px 220px 18px 18px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;font-weight:700;color:var(--g);font-size:14.5px}
+.stats span{display:block;color:var(--gold2);font-size:20px;margin-bottom:4px}
+/* blog */
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.post img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.post div{padding:14px}
+.post b{color:var(--g);font-size:16px}
+/* lab + advisor */
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px}
+.ings{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ing{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;padding:9px 11px;cursor:pointer;background:var(--card);font-size:14px}
+.ing.on{border-color:var(--g);background:#F1F5EC}
+.ing img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+.meter{margin:9px 0}
+.meter b{font-size:13px;color:var(--g);display:flex;justify-content:space-between}
+.bar{height:9px;border-radius:6px;background:#EAE2D2;overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--g2));width:0;transition:.4s}
+.saved{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.saved .bl{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);border-radius:10px;padding:8px 12px;margin-bottom:8px;font-size:13.5px}
+.advres{background:#FCF7E8;border:1px solid #F0E3B4;border-radius:14px;padding:16px;margin-top:14px}
+.advres h4{margin:0 0 6px;color:var(--g)}
+.advres ol{margin:6px 18px 0 0;padding:0}
+.advres li{margin-bottom:6px;font-size:14px}
+/* footer */
+footer{background:var(--btn);color:#E9E3D2;margin-top:46px;padding:30px 5vw;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer b{color:var(--gold);display:block;margin-bottom:6px}
+footer a{display:block;padding:2px 0;font-size:14px;color:#D8D2C0}
+footer a:hover{color:#fff}
+.fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:0;padding:12px 5vw;text-align:center;font-size:12.5px;color:#B9B29E;background:var(--btn)}
+/* float + toast */
+.wa{position:fixed;bottom:20px;inset-inline-start:20px;background:#25D366;color:#fff;border:0;border-radius:40px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;z-index:60;box-shadow:0 8px 22px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px;font-size:14px}
+.toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--btn);color:#fff;padding:10px 24px;border-radius:30px;z-index:70;display:none;font-size:14px;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:820px){
+ .hin{grid-template-columns:auto 1fr auto;padding:8px 4vw}
+ nav{display:flex;overflow-x:auto;gap:14px;font-size:13px;width:100%;order:3;justify-self:stretch;padding:6px 0 2px}.hin{grid-template-columns:1fr auto}.searchbar{display:none}.hin .logo{height:56px;margin:0 auto}.hd{gap:6px}.icobtn{width:38px;height:38px;font-size:15px}
+ .slide{grid-template-columns:1fr;min-height:0}
+ .slide .ph{order:-1;min-height:230px;height:230px}
+ .slide .tx{padding:20px 18px 26px}.slide h1{font-size:34px}.slide p{font-size:16px}
+ .hero{margin:14px 4vw 0}.feat{grid-template-columns:repeat(2,1fr);margin:16px 4vw 0}
+ .promos,.det,.two,.about,.lab{grid-template-columns:1fr}
+ .grid,.grid.four,.grid.three{grid-template-columns:repeat(2,1fr);gap:11px}
+ .shop{grid-template-columns:1fr}.side{position:static}
+ .stats{grid-template-columns:1fr}
+ .cats{gap:14px}.cat{width:92px;font-size:12.5px}.cat .c{width:82px;height:82px}
+ .promo .cir{display:none}.promo{min-height:0}
+ .nd{padding:20px}.nd h3{font-size:23px}
+ footer{grid-template-columns:1fr;gap:16px}
+ .top{font-size:11px;justify-content:center}
+ h2.s{font-size:24px;margin:32px 0 4px}
+ .ings{grid-template-columns:1fr}
+}
+</style></head><body>
+<div class="top">
+ <span><b>❦</b> جودة يمنية .. بطابع أصيل</span>
+ <span>⌖ أبوظبي - بني ياس سنتر</span>
+ <span>⏱ التوصيل متاح ٢٤ ساعة</span>
+</div>
+<header>
+ <div class="hin">
+  <nav id="nav">
+   <a href="#/" data-r="home">الرئيسية</a>
+   <a href="#/shop" data-r="shop">المتجر</a>
+   <a href="#/lab" data-r="lab">مختبر الخلطات</a>
+   <a href="#/adv">مرشد الخلطات</a>
+   <a href="#/about" data-r="about">من نحن</a>
+   <a href="#/blog" data-r="blog">المدونة</a>
+  </nav>
+  <a href="#/"><img class="logo" src="5-logo.png" alt="مطحنة سهول اليمن"></a>
+  <div class="hd">
+   <div class="searchbar" id="sb"><input id="q" placeholder="ابحث عن منتج..." oninput="doSearch(this.value)"></div>
+   <button class="icobtn" onclick="toggleSearch()" title="بحث">⌕</button>
+   <button class="icobtn" id="themeBtn" onclick="setTheme(TH==='dark'?'light':'dark')" title="theme">☾</button>
+   <button class="icobtn" id="langBtn" onclick="setLang(L==='ar'?'en':'ar')" title="language">EN</button>
+   <button class="icobtn" onclick="location.hash='#/cart'" title="السلة">🛍<i id="cc">0</i></button>
+  </div>
+ </div>
+</header>
+<div class="sample" id="notice">صور المنتجات معاد تصويرها بالذكاء الاصطناعي من صور المحل، وصور العسل نماذج مولدة. لا توجد أسعار معتمدة على الموقع: السعر والتوفر يتأكدان عبر واتساب.</div>
+<main id="app"></main>
+<footer id="foot">
+ <div><b>مطحنة سهول اليمن</b>عسل وبهارات وقهوة ومنتجات يمنية<br>أبوظبي - بني ياس سنتر<br><a onclick="wa(true)">واتساب: +971 58 258 2004</a></div>
+ <div><b>روابط</b><a href="#/shop">المتجر</a><a href="#/lab">مختبر الخلطات</a><a href="#/about">من نحن</a><a href="#/blog">المدونة</a></div>
+ <div><b>الطلب والتوصيل</b><a onclick="wa(true)">الطلب عبر واتساب</a><a>التوصيل متاح ٢٤ ساعة</a><a>الدفع عند التوصيل أو التحويل</a></div>
+</footer>
+<div class="fbot" id="fbot">© مطحنة سهول اليمن - أبوظبي - بني ياس سنتر</div>
+<button class="wa" id="waFloat" onclick="wa(true)">✆ تواصل معنا عبر واتساب</button>
+<div class="toast" id="toast"></div>
+<script>
+var WA="971582582004";
+var SHEET_URL="";
+var L=localStorage.getItem("lang")||"ar";
+var TH=localStorage.getItem("theme")||"light";
+var D={
+ar:{home:"الرئيسية",shop:"المتجر",lab:"مختبر الخلطات",adv:"مرشد الخلطات",about:"من نحن",blog:"المدونة",cart:"السلة",
+t1:"جودة يمنية .. بطابع أصيل",t2:"أبوظبي - بني ياس سنتر",t3:"التوصيل متاح ٢٤ ساعة",search:"ابحث عن منتج...",
+notice:"صور المنتجات معاد تصويرها بالذكاء الاصطناعي من صور المحل، وصور العسل نماذج مولدة. لا توجد أسعار معتمدة على الموقع: السعر والتوفر يتأكدان عبر واتساب.",
+s1s:"مطحنة",s1h:"سهول اليمن",s1p:"للعسل والبهارات والقهوة الأصيلة",s1q:"نكهة يمنية أصيلة .. بجودة تثق بها",
+s2s:"من المطحنة",s2h:"بهارات وأعشاب",s2p:"مطحونة ومخلوطة عندنا",s2q:"السعر والتوفر يتأكدان عبر واتساب",
+s3s:"مجلس القهوة",s3h:"قهوة وشاي",s3p:"بن يمني بعبوات أصلية",s3q:"اطلبي عبر واتساب",
+shopNow:"تسوق الآن",f1:"التوصيل متاح ٢٤ ساعة",f2:"السعر يتأكد قبل التوصيل",f3:"الطلب عبر واتساب",f4:"أبوظبي - بني ياس سنتر",
+ourCats:"أقسامنا",ourCatsSub:"اختاري القسم وابدئي التسوق",
+p1h:"منتجات المطحنة",p1p:"بهارات وأعشاب وقهوة من رفوف المحل",p2h:"نكهات أصيلة",p2p:"بهارات يمنية غنية بطعم فريد",p2b:"تسوق البهارات",
+ndSoon:"قريباً",ndH:"عروض اليوم الوطني",ndP:"نحضّر لكم عرضاً خاصاً بمناسبة اليوم الوطني. تفاصيل العرض والأسعار تُعلن هنا وعبر واتساب.",ndB:"اعرفي العرض عبر واتساب",
+featured:"أبرز منتجاتنا",featuredSub:"تشكيلة مختارة من رفوف المطحنة",allP:"كل المنتجات",labOpen:"افتحي مختبر الخلطات",
+price:"السعر يتأكد عبر واتساب",add:"أضف إلى السلة",newb:"جديد",all:"الكل",filter:"تصفية المنتجات",catl:"الفئة",reset:"إعادة ضبط",prods:"منتج",noRes:"لا نتائج",
+crumb:"الرئيسية",priceBox:"السعر يُؤكَّد عبر واتساب قبل التوصيل",desc:"الوصف",moreInfo:"معلومات إضافية",similar:"منتجات مشابهة",
+summary:"ملخص الطلب",empty:"السلة فارغة",cartNote:"لا يوجد دفع على الموقع. سيؤكد المحل التوفر والسعر عبر واتساب قبل التوصيل.",delNote:"التوصيل متاح ٢٤ ساعة داخل أبوظبي.",
+goCheckout:"متابعة إلى بيانات التوصيل",goShop:"متابعة التسوق",
+coTitle:"إتمام الطلب",coSub:"املئي بيانات التوصيل، ثم يفتح واتساب برسالة الطلب جاهزة",dinfo:"معلومات التوصيل",name:"الاسم الكامل",phone:"رقم الجوال",area:"المنطقة",addr:"العنوان بالتفصيل",addrPh:"الشارع، المبنى، رقم الشقة",notes:"ملاحظات (اختياري)",notesPh:"أي تفاصيل إضافية",
+dm:"طريقة التوصيل",dn:"توصيل عادي",df:"توصيل سريع",etaL:"الوقت المتوقع للتوصيل:",etaN:"الموعد النهائي يُؤكَّد عبر واتساب حسب المنطقة والتوفر.",
+pay:"طريقة الدفع",payV:"عند التوصيل أو تحويل",coNote:"لا يوجد دفع على الموقع ولا أسعار معتمدة بعد. يُرسل الطلب عبر واتساب ليؤكد المحل التوفر والسعر وموعد التوصيل.",
+place:"إتمام الطلب عبر واتساب",waHint:"تفتح رسالة واتساب جاهزة، وتُرسلينها بضغطة واحدة.",
+aboutH:"قصة سهول اليمن",aboutP1:"مطحنة سهول اليمن في أبوظبي، بني ياس سنتر. نبيع العسل والبهارات والقهوة والمنتجات اليمنية، بجودة يمنية وبطابع أصيل.",aboutP2:"نختار المنتجات من رفوف المحل ونعرضها هنا بالصور والأسماء، والسعر والتوفر يتأكدان معك عبر واتساب قبل التوصيل.",contact:"تواصل معنا",
+regions:"من مناطق اليمن",regionsSub:"منتجات من مناطق معروفة بمنتجاتها",
+blogT:"مقالات ونصائح",blogSub:"محتوى تعريفي عن منتجات المطحنة",blogD:"المقالات للتعريف بالمنتجات، وليست نصيحة طبية.",
+ings:"المكونات",saveB:"حفظ الخلطة",labNote:"الأداة تفاعلية وتعمل على جهازك، وتعتمد على تركيبات من منتجات المحل. ليست نصيحة طبية.",result:"نتيجة الخلطة",notChosen:"لم تُختَر مكونات بعد.",maxI:"٥ مكونات كحد أقصى",bdesc:"وصف الخلطة",bq:"الكميات النهائية والسعر يُؤكدان عبر واتساب.",myB:"خلطاتي المحفوظة",noB:"لا خلطات محفوظة بعد.",bname:"اسم الخلطة (مثال: خلطة الشتاء)",bdef:"خلطة سهول اليمن",tryAdv:"جرّبي مرشد الخلطات",orderWa:"اطلبيها عبر واتساب",
+advSub:"اختاري المناسبة والطعم، ونقترح لك خلطة من منتجات المطحنة",occ:"المناسبة",taste:"الطعم",sugg:"الاقتراح",advNote:"اقتراحات مبنية على منتجات المحل فقط، وليست نصيحة طبية.",addItem:"أضيفيه إلى طلبك من صفحة المنتج.",
+warmth:"حرارة/دفء",sweet:"حلاوة",fresh:"انتعاش",strength:"قوة الطعم",
+g_warm:"مشروب دافئ",g_digest:"بعد الأكل",g_energy:"طاقة للنهار",g_host:"ضيافة",g_breakfast:"فطور",t_mild:"معتدل",t_sweet:"حلو",t_hot:"حار",
+fAbout:"مطحنة سهول اليمن",fAboutP:"عسل وبهارات وقهوة ومنتجات يمنية",fLinks:"روابط",fOrder:"الطلب والتوصيل",fPay:"الدفع عند التوصيل أو التحويل",rights:"© مطحنة سهول اليمن - أبوظبي - بني ياس سنتر",
+waF:"تواصل معنا عبر واتساب",tAdd:"تمت الإضافة إلى السلة",tReady:"تم تجهيز رسالة الطلب على واتساب",tEmpty:"السلة فارغة",tSaved:"تم حفظ الخلطة",tPick:"اختاري مكونات أولاً",tLater:"معلومات إضافية تُضاف لاحقاً",
+dvn:"توصيل عادي",dvw:"خلال ٢٤ ساعة من تأكيد الطلب",dvf:"رسوم التوصيل تُحدد عند التأكيد",dfn:"توصيل سريع",dfw:"أقرب موعد متاح اليوم",dff:"رسوم إضافية تُحدد عند التأكيد",
+waMsg:"السلام عليكم، أريد الاستفسار عن منتجات مطحنة سهول اليمن.",waOrder:"السلام عليكم، أريد طلب:",waName:"الاسم:",waPhone:"الجوال:",waArea:"المنطقة:",waAddr:"العنوان:",waDeliv:"طريقة التوصيل:",waNotes:"ملاحظات:",waId:"رقم الطلب:",waConfirm:"أرجو تأكيد التوفر والسعر قبل التوصيل."},
+en:{home:"Home",shop:"Shop",lab:"Blend Lab",adv:"Blend Guide",about:"About",blog:"Blog",cart:"Cart",
+t1:"Authentic Yemeni quality",t2:"Abu Dhabi - Baniyas Center",t3:"Delivery available 24 hours",search:"Search products...",
+notice:"Product photos are AI re-photographed from shop photos, and honey images are generated samples. No prices are approved on this site: price and availability are confirmed on WhatsApp.",
+s1s:"The Mill",s1h:"Souhol Al Yemen",s1p:"Honey, spices and authentic coffee",s1q:"Authentic Yemeni flavour you can trust",
+s2s:"From the mill",s2h:"Spices & herbs",s2p:"Ground and blended in house",s2q:"Price and availability confirmed on WhatsApp",
+s3s:"Coffee corner",s3h:"Coffee & tea",s3p:"Yemeni beans in original packs",s3q:"Order on WhatsApp",
+shopNow:"Shop now",f1:"Delivery available 24 hours",f2:"Price confirmed before delivery",f3:"Order on WhatsApp",f4:"Abu Dhabi - Baniyas Center",
+ourCats:"Our categories",ourCatsSub:"Pick a category and start shopping",
+p1h:"Mill products",p1p:"Spices, herbs and coffee from our shelves",p2h:"Authentic flavours",p2p:"Rich Yemeni spices with a unique taste",p2b:"Shop spices",
+ndSoon:"Soon",ndH:"National Day offers",ndP:"We are preparing a special National Day offer. Details and prices will be announced here and on WhatsApp.",ndB:"Ask about the offer on WhatsApp",
+featured:"Featured products",featuredSub:"A selection from the mill shelves",allP:"All products",labOpen:"Open the blend lab",
+price:"Price confirmed on WhatsApp",add:"Add to cart",newb:"New",all:"All",filter:"Filter products",catl:"Category",reset:"Reset",prods:"products",noRes:"No results",
+crumb:"Home",priceBox:"Price is confirmed on WhatsApp before delivery",desc:"Description",moreInfo:"More info",similar:"Similar products",
+summary:"Order summary",empty:"Your cart is empty",cartNote:"No payment on the site. The shop confirms availability and price on WhatsApp before delivery.",delNote:"Delivery available 24 hours inside Abu Dhabi.",
+goCheckout:"Continue to delivery details",goShop:"Continue shopping",
+coTitle:"Checkout",coSub:"Fill in your delivery details, then WhatsApp opens with the order ready to send",dinfo:"Delivery details",name:"Full name",phone:"Mobile number",area:"Area",addr:"Full address",addrPh:"Street, building, apartment",notes:"Notes (optional)",notesPh:"Anything else we should know",
+dm:"Delivery method",dn:"Standard delivery",df:"Express delivery",etaL:"Expected delivery time:",etaN:"The final time is confirmed on WhatsApp based on area and availability.",
+pay:"Payment",payV:"On delivery or by transfer",coNote:"No payment on the site and no approved prices yet. The order is sent on WhatsApp so the shop can confirm availability, price and delivery time.",
+place:"Complete order on WhatsApp",waHint:"A ready WhatsApp message opens; you send it with one tap.",
+aboutH:"The Souhol Al Yemen story",aboutP1:"Souhol Al Yemen Mill in Abu Dhabi, Baniyas Center. We sell honey, spices, coffee and Yemeni products, with Yemeni quality and an authentic character.",aboutP2:"We pick products from our shelves and show them here with photos and names. Price and availability are confirmed with you on WhatsApp before delivery.",contact:"Contact us",
+regions:"From Yemen's regions",regionsSub:"Products from regions known for them",
+blogT:"Articles & tips",blogSub:"Introductory content about our products",blogD:"Articles describe our products; they are not medical advice.",
+ings:"Ingredients",saveB:"Save blend",labNote:"This tool runs in your browser and builds blends from our products. It is not medical advice.",result:"Blend result",notChosen:"No ingredients chosen yet.",maxI:"5 ingredients maximum",bdesc:"Blend description",bq:"Final quantities and price are confirmed on WhatsApp.",myB:"My saved blends",noB:"No saved blends yet.",bname:"Blend name (e.g. Winter blend)",bdef:"Souhol Al Yemen blend",tryAdv:"Try the blend guide",orderWa:"Order it on WhatsApp",
+advSub:"Pick an occasion and a taste, and we suggest a blend from our products",occ:"Occasion",taste:"Taste",sugg:"Suggestion",advNote:"Suggestions are based only on our products and are not medical advice.",addItem:"Add it to your order from the product page.",
+warmth:"Warmth",sweet:"Sweetness",fresh:"Freshness",strength:"Strength",
+g_warm:"A warm drink",g_digest:"After a meal",g_energy:"Daytime energy",g_host:"Hosting guests",g_breakfast:"Breakfast",t_mild:"Mild",t_sweet:"Sweet",t_hot:"Hot",
+fAbout:"Souhol Al Yemen Mill",fAboutP:"Honey, spices, coffee and Yemeni products",fLinks:"Links",fOrder:"Order & delivery",fPay:"Payment on delivery or by transfer",rights:"© Souhol Al Yemen Mill - Abu Dhabi - Baniyas Center",
+waF:"Contact us on WhatsApp",tAdd:"Added to cart",tReady:"Your WhatsApp order is ready",tEmpty:"Your cart is empty",tSaved:"Blend saved",tPick:"Choose ingredients first",tLater:"More info coming soon",
+dvn:"Standard delivery",dvw:"Within 24 hours of order confirmation",dvf:"Delivery fee confirmed on confirmation",dfn:"Express delivery",dfw:"Nearest slot available today",dff:"Extra fee confirmed on confirmation",
+waMsg:"Hello, I would like to ask about Souhol Al Yemen Mill products.",waOrder:"Hello, I would like to order:",waName:"Name:",waPhone:"Mobile:",waArea:"Area:",waAddr:"Address:",waDeliv:"Delivery:",waNotes:"Notes:",waId:"Order no.:",waConfirm:"Please confirm availability and price before delivery."}};
+function t(k){return (D[L]&&D[L][k])||D.ar[k]||k}
+function nm(p){return L==="ar"?p.n:p.nEn}
+function ds(p){return L==="ar"?p.d:p.dEn}
+var DELIV={ar:{normal:{name:"توصيل عادي",win:"خلال ٢٤ ساعة من تأكيد الطلب",fee:"رسوم التوصيل تُحدد عند التأكيد"},fast:{name:"توصيل سريع",win:"أقرب موعد متاح اليوم",fee:"رسوم إضافية تُحدد عند التأكيد"}},en:{normal:{name:"Standard delivery",win:"Within 24 hours of order confirmation",fee:"Delivery fee confirmed on confirmation"},fast:{name:"Express delivery",win:"Nearest slot available today",fee:"Extra fee confirmed on confirmation"}}};
+function dv(k){return DELIV[L==="ar"?"ar":"en"][k]}
+var CAT={honey:"العسل",spice:"البهارات",coffee:"القهوة",herb:"أعشاب طبيعية",mill:"منتجات المطحنة"};
+var CATEN={honey:"Honey",spice:"Spices",coffee:"Coffee",herb:"Herbs",mill:"Mill products"};
+function cn(k){return L==="ar"?CAT[k]:CATEN[k]}
+var P=[
+{id:"kbous",n:"قهوة الكبوس 250 غ",nEn:"Kabous Coffee 250 g",c:"coffee",i:"kbous-coffee",d:"بن يمني بعبوة الكبوس 250 غرام.",dEn:"Yemeni beans in a 250 g Kabous pack.",tag:"coffee"},
+{id:"tea",n:"شاي الكبوس",nEn:"Kabous Tea",c:"coffee",i:"tea-tins",d:"شاي الكبوس بعبوته الأصلية.",dEn:"Kabous tea in its original tin."},
+{id:"fenu",n:"حلبة الرجوي 500 غ",nEn:"Al-Rajwi Fenugreek 500 g",c:"herb",i:"fenugreek",d:"حلبة الرجوي عبوة 500 غرام.",dEn:"Al-Rajwi fenugreek, 500 g pack.",tag:"warm"},
+{id:"chili",n:"فلفل أحمر مجفف",nEn:"Dried Red Pepper",c:"spice",i:"chillies",d:"فلفل أحمر مجفف.",dEn:"Dried red pepper.",tag:"hot"},
+{id:"garlic",n:"ثوم بلدي",nEn:"Local Garlic",c:"spice",i:"garlic",d:"ثوم بلدي.",dEn:"Local garlic.",tag:"hot"},
+{id:"leaves",n:"أوراق خضراء (الاسم يتأكد)",nEn:"Green Leaves (name to confirm)",c:"herb",i:"leaves",d:"أوراق خضراء، اسم المنتج يتأكد من المحل.",dEn:"Green leaves; the product name is being confirmed with the shop.",tag:"fresh"},
+{id:"raisin",n:"زبيب",nEn:"Raisins",c:"mill",i:"raisins",d:"زبيب.",dEn:"Raisins.",tag:"sweet"},
+{id:"fish",n:"سمك مجفف",nEn:"Dried Fish",c:"mill",i:"dried-fish",d:"سمك مجفف.",dEn:"Dried fish."},
+{id:"dried",n:"مجففات (الاسم يتأكد)",nEn:"Dried Goods (name to confirm)",c:"mill",i:"mushroom",d:"اسم المنتج يتأكد من المحل.",dEn:"The product name is being confirmed with the shop."},
+{id:"corn",n:"ذرة حبوب",nEn:"Corn Kernels",c:"mill",i:"corn",d:"ذرة حبوب.",dEn:"Corn kernels."},
+{id:"abu",n:"بسكويت أبو ولد",nEn:"Abu Walad Biscuits",c:"mill",i:"abu-walad",d:"بسكويت ساندويش أبو ولد.",dEn:"Abu Walad sandwich biscuits."},
+{id:"h1",n:"عسل طبيعي",nEn:"Natural Honey",c:"honey",i:"honey-natural",d:"عسل طبيعي.",dEn:"Natural honey.",tag:"sweet"},
+{id:"h2",n:"عسل أبيض كيرغيز",nEn:"Kyrgyz White Honey",c:"honey",i:"honey-kyrgyz",d:"عسل أبيض كيرغيز.",dEn:"Kyrgyz white honey.",tag:"sweet"},
+{id:"h3",n:"عسل السدر",nEn:"Sidr Honey",c:"honey",i:"honey-sidr",d:"عسل السدر.",dEn:"Sidr honey.",tag:"warm"},
+{id:"h4",n:"عسل سدر رقم ١",nEn:"Sidr Honey No.1",c:"honey",i:"honey-sidr1",d:"عسل سدر رقم ١.",dEn:"Sidr honey, variety no.1.",tag:"warm"},
+{id:"h5",n:"عسل سمرة",nEn:"Sumra Honey",c:"honey",i:"honey-sumra",d:"عسل سمرة.",dEn:"Sumra honey.",tag:"warm"},
+{id:"oil",n:"زيت زيتون السنابل الذهبية",nEn:"Golden Ears Olive Oil",c:"mill",i:"olive-oil",d:"زيت زيتون السنابل الذهبية.",dEn:"Golden Ears olive oil."},
+{id:"milk",n:"حليب مبخّر الممتاز",nEn:"Al-Mumtaz Evaporated Milk",c:"mill",i:"milk-almomtaz",d:"حليب مبخّر الممتاز.",dEn:"Al-Mumtaz evaporated milk."},
+{id:"beans",n:"فاصوليا حمراء الهنا",nEn:"Al-Hana Red Beans",c:"mill",i:"beans-alhana",d:"فاصوليا حمراء الهنا.",dEn:"Al-Hana red kidney beans."},
+{id:"tuna",n:"تونة الغويزي",nEn:"Al-Ghuwayzi Tuna",c:"mill",i:"tuna-ghuwayzi",d:"تونة الغويزي.",dEn:"Al-Ghuwayzi tuna."}];
+var ASSET={"logo.png":"5-logo.png","s-raisins.jpg":"6-s-raisins.jpg","s-kbous-coffee.jpg":"7-s-kbous-coffee.jpg","s-honey-sidr1.jpg":"8-s-honey-sidr1.jpg","s-mushroom.jpg":"9-s-mushroom.jpg","s-chillies.jpg":"10-s-chillies.jpg","mandi-spice.png":"11-mandi-spice.png","s-tea-tins.jpg":"12-s-tea-tins.jpg","s-dried-fish.jpg":"13-s-dried-fish.jpg","sidr-honey.png":"14-sidr-honey.png","s-beans-alhana.jpg":"15-s-beans-alhana.jpg","s-corn.jpg":"16-s-corn.jpg","s-garlic.jpg":"17-s-garlic.jpg","yemeni-coffee.png":"18-yemeni-coffee.png","s-milk-almomtaz.jpg":"19-s-milk-almomtaz.jpg","s-tuna-ghuwayzi.jpg":"20-s-tuna-ghuwayzi.jpg","s-honey-natural.jpg":"21-s-honey-natural.jpg","s-fenugreek.jpg":"22-s-fenugreek.jpg","s-honey-sidr.jpg":"23-s-honey-sidr.jpg","s-honey-kyrgyz.jpg":"24-s-honey-kyrgyz.jpg","s-abu-walad.jpg":"25-s-abu-walad.jpg","s-leaves.jpg":"26-s-leaves.jpg","itr-herb.png":"27-itr-herb.png","s-olive-oil.jpg":"28-s-olive-oil.jpg","s-honey-sumra.jpg":"29-s-honey-sumra.jpg"};
+function byId(id){return P.filter(function(p){return p.id==id})[0]}
+function img(p){return ASSET["s-"+p.i+".jpg"]||ASSET[p.i+".png"]||""}
+var cart=JSON.parse(localStorage.getItem("cartV3")||"{}");
+var fav=JSON.parse(localStorage.getItem("favV1")||"{}");
+function save(){localStorage.setItem("cartV3",JSON.stringify(cart));var n=0;for(var k in cart)n+=cart[k];var c=document.getElementById("cc");if(c)c.textContent=n}
+function toast(m){var e=document.getElementById("toast");e.textContent=m;e.style.display="block";clearTimeout(window._tt);window._tt=setTimeout(function(){e.style.display="none"},1800)}
+function add(id,q){cart[id]=(cart[id]||0)+(q||1);save();toast(t("tAdd"));render(true)}
+function setq(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();render()}
+function del(id){delete cart[id];save();render()}
+function favtog(id){fav[id]=!fav[id];localStorage.setItem("favV1",JSON.stringify(fav));render(true)}
+function toggleSearch(){var s=document.getElementById("sb");s.style.display=(s.style.display==="flex")?"none":"flex";if(s.style.display==="flex")document.getElementById("q").focus()}
+function setLang(l){L=l;localStorage.setItem("lang",l);document.documentElement.lang=l;document.documentElement.dir=(l==="ar"?"rtl":"ltr");render(true);setToggles()}
+function setTheme(x){TH=x;localStorage.setItem("theme",x);document.documentElement.dataset.theme=x;setToggles()}
+function setToggles(){var b=document.getElementById("langBtn");if(b)b.textContent=(L==="ar"?"EN":"ع");var d=document.getElementById("themeBtn");if(d)d.textContent=(TH==="dark"?"☀":"☾")}
+function card(p,isNew){
+ return '<div class="p"><span class="heart'+(fav[p.id]?" on":"")+'" onclick="favtog(\''+p.id+'\')">'+(fav[p.id]?"♥":"♡")+'</span>'+(isNew?'<span class="new">'+t("newb")+'</span>':'')+
+ '<div class="im" onclick="location.hash=\'#/p/'+p.id+'\'"><img src="'+img(p)+'" alt="'+nm(p)+'" loading="lazy"></div>'+
+ '<div class="in"><b onclick="location.hash=\'#/p/'+p.id+'\'">'+nm(p)+'</b><div class="pr">'+t("price")+'</div>'+
+ '<button class="btn sm" onclick="add(\''+p.id+'\')">'+t("add")+'</button></div></div>'}
+var slides=[{bg:"23-s-honey-sidr.jpg",s:"s1s",h:"s1h",p:"s1p",q:"s1q"},{bg:"11-mandi-spice.png",s:"s2s",h:"s2h",p:"s2p",q:"s2q"},{bg:"7-s-kbous-coffee.jpg",s:"s3s",h:"s3h",p:"s3p",q:"s3q"}];
+var si=0,timer;
+function showS(n){si=(n+slides.length)%slides.length;document.querySelectorAll(".slide").forEach(function(e,k){e.classList.toggle("on",k==si)});document.querySelectorAll(".dots span").forEach(function(e,k){e.classList.toggle("on",k==si)})}
+function home(){
+ var h='<section class="hero">';
+ slides.forEach(function(s,k){h+='<div class="slide'+(k?'':' on')+'"><div class="tx"><small>'+t(s.s)+'</small><h1>'+t(s.h)+'</h1><p>'+t(s.p)+'</p><p class="q">'+t(s.q)+'</p><a class="btn gold" href="#/shop">'+t("shopNow")+' ‹</a></div><img class="ph" src="'+s.bg+'" alt=""></div>'});
+ h+='<button class="arrow r" onclick="showS(si-1)">›</button><button class="arrow l" onclick="showS(si+1)">‹</button><div class="dots">'+slides.map(function(s,k){return '<span class="'+(k?'':'on')+'" onclick="showS('+k+')"></span>'}).join('')+'</div></section>';
+ h+='<section class="feat"><div><span>⏱</span>'+t("f1")+'</div><div><span>✓</span>'+t("f2")+'</div><div><span>☎</span>'+t("f3")+'</div><div><span>⌂</span>'+t("f4")+'</div></section>';
+ h+='<h2 class="s">'+t("ourCats")+'</h2><p class="sub">'+t("ourCatsSub")+'</p>';
+ h+='<section class="cats">'+["honey","coffee","spice","mill","herb"].map(function(k){var ic={honey:"sidr-honey.png",coffee:"yemeni-coffee.png",spice:"mandi-spice.png",mill:"s-olive-oil.jpg",herb:"itr-herb.png"}[k];return '<a class="cat" href="#/shop/'+k+'"><div class="c"><img src="'+ASSET[ic]+'" alt=""></div>'+cn(k)+'</a>'}).join('')+'</section>';
+ h+='<section class="promos"><div class="promo a"><div><h3>'+t("p1h")+'</h3><p>'+t("p1p")+'</p><a class="btn gold" href="#/shop/mill">'+t("shopNow")+' ‹</a></div><div class="cir"><img src="11-mandi-spice.png" alt=""></div></div>'+
+ '<div class="promo b"><div><h3>'+t("p2h")+'</h3><p>'+t("p2p")+'</p><a class="btn gold" href="#/shop/spice">'+t("p2b")+' ‹</a></div></div></section>';
+ h+='<section class="nd"><div><span class="pill">'+t("ndSoon")+'</span><h3>'+t("ndH")+'</h3><p>'+t("ndP")+'</p></div><a class="btn gold" onclick="wa(true)">'+t("ndB")+'</a></section>';
+ h+='<h2 class="s">'+t("featured")+'</h2><p class="sub">'+t("featuredSub")+'</p>';
+ h+='<section class="grid wrap">'+["h3","kbous","chili","fenu","garlic"].map(function(i,k){return card(byId(i),k==0)}).join('')+'</section>';
+ h+='<div style="text-align:center;margin-top:22px"><a class="btn ghost" href="#/shop">'+t("allP")+' (20) ‹</a></div>';
+ h+='<h2 class="s">'+t("lab")+'</h2><p class="sub">'+t("labNote")+'</p>';
+ h+='<section class="wrap" style="text-align:center;margin-top:10px"><a class="btn" href="#/lab">'+t("labOpen")+' ‹</a></section>';
+ return h}
+var filt={cat:{},q:""};
+function shop(c){
+ var sel=c?[c]:Object.keys(filt.cat).filter(function(k){return filt.cat[k]});
+ var q=(filt.q||"").toLowerCase();
+ var list=P.filter(function(p){return (!sel.length||sel.indexOf(p.c)>-1)&&(!q||nm(p).toLowerCase().indexOf(q)>-1||p.n.indexOf(filt.q)>-1||p.nEn.toLowerCase().indexOf(q)>-1)});
+ var h='<div class="wrap"><h2 class="s">'+t("allP")+'</h2><p class="sub">'+list.length+' '+t("prods")+'</p>';
+ h+='<div class="chips"><button class="chip'+(!sel.length?' on':'')+'" onclick="filt.cat={};location.hash=\'#/shop\'">'+t("all")+'</button>'+Object.keys(CAT).map(function(k){return '<button class="chip'+(sel.indexOf(k)>-1?' on':'')+'" onclick="filt.cat={};filt.cat[\''+k+'\']=true;location.hash=\'#/shop/'+k+'\'">'+cn(k)+'</button>'}).join('')+'</div>';
+ h+='<section class="shop"><aside class="side"><h4>'+t("filter")+'</h4><hr><h4>'+t("catl")+'</h4>'+Object.keys(CAT).map(function(k){return '<label><input type="checkbox" '+(sel.indexOf(k)>-1?'checked':'')+' onchange="tg(\''+k+'\',this.checked)"> '+cn(k)+'</label>'}).join('')+
+ '<hr><p class="note">'+t("price")+'.</p><a class="btn sm" style="text-align:center" href="#/shop" onclick="filt.cat={};filt.q=\'\'">'+t("reset")+'</a></aside><div><div class="grid four" style="padding:0">'+(list.map(function(p){return card(p)}).join('')||'<p>'+t("noRes")+'</p>')+'</div></div></section></div>';
+ return h}
+function tg(k,v){filt.cat[k]=v;render()}
+function doSearch(v){filt.q=v;if(location.hash.indexOf("#/shop")!=0)location.hash="#/shop";else render(true)}
+var dq=1;
+function detail(id){
+ var p=byId(id);if(!p)return "";dq=1;
+ var same=P.filter(function(x){return x.c==p.c&&x.id!=id}).slice(0,3);
+ var h='<div class="crumb">'+t("crumb")+' / '+t("shop")+' / '+cn(p.c)+' / '+nm(p)+'</div><div class="wrap"><section class="det"><div><div class="big"><img id="bigimg" src="'+img(p)+'" alt="'+nm(p)+'"></div><div class="thumbs"><img src="'+img(p)+'" onclick="document.getElementById(\'bigimg\').src=this.src" alt="">'+same.map(function(s){return '<img src="'+img(s)+'" onclick="location.hash=\'#/p/'+s.id+'\'" alt="">'}).join('')+'</div></div><div><h1>'+nm(p)+'</h1><p class="note">'+cn(p.c)+'</p><div class="pricebox">'+t("priceBox")+'</div><p>'+ds(p)+'</p><div class="qty"><button onclick="dq=Math.max(1,dq-1);document.getElementById(\'dq\').textContent=dq">−</button><span id="dq">1</span><button onclick="dq++;document.getElementById(\'dq\').textContent=dq">+</button></div> <button class="btn" style="margin-inline-start:10px" onclick="add(\''+p.id+'\',dq)">'+t("add")+'</button><div class="feat" style="margin:22px 0 0;grid-template-columns:repeat(3,1fr);gap:8px"><div><span>⏱</span>'+t("f1")+'</div><div><span>✓</span>'+t("f2")+'</div><div><span>☎</span>'+t("f3")+'</div></div></div></section>';
+ h+='<div class="tabs"><span class="on">'+t("desc")+'</span><span onclick="toast(\''+t("tLater")+'\')">'+t("moreInfo")+'</span></div><div class="tabbox">'+ds(p)+'<br><br>'+t("priceBox")+'</div>';
+ h+='<h2 class="s">'+t("similar")+'</h2><section class="grid three">'+same.map(function(s){return card(s)}).join('')+'</section></div>';
+ return h}
+function cartV(){
+ var ks=Object.keys(cart);
+ var h='<div class="wrap"><h2 class="s">'+t("cart")+'</h2><section class="two"><div class="box"><h3>'+t("summary")+' ('+ks.length+')</h3>'+
+ (ks.map(function(k){var p=byId(k);return '<div class="row"><button class="x" onclick="del(\''+k+'\')">✕</button><div class="qty"><button onclick="setq(\''+k+'\',-1)">−</button><span>'+cart[k]+'</span><button onclick="setq(\''+k+'\',1)">+</button></div><span class="n">'+nm(p)+'</span><img src="'+img(p)+'" alt=""></div>'}).join('')||'<p>'+t("empty")+'</p>')+
+ '</div><div class="box"><h3>'+t("cart")+'</h3><p class="note">'+t("cartNote")+'</p><p class="note">'+t("delNote")+'</p><a class="btn block" style="text-align:center;margin-top:10px" href="#/checkout">'+t("goCheckout")+'</a><a class="btn ghost block" style="text-align:center;margin-top:8px" href="#/shop">'+t("goShop")+'</a></div></section></div>';
+ return h}
+var deliv="normal";
+function setDeliv(k){deliv=k;render(true)}
+function checkout(){
+ var ks=Object.keys(cart);
+ var d=dv(deliv);
+ var h='<div class="wrap"><h2 class="s">'+t("coTitle")+'</h2><p class="sub">'+t("coSub")+'</p><section class="two">';
+ h+='<div class="box"><h3>'+t("dinfo")+'</h3><label class="lbl">'+t("name")+'</label><input class="f" id="nm" placeholder="'+t("name")+'"><label class="lbl">'+t("phone")+'</label><input class="f" id="ph" inputmode="tel" placeholder="05xxxxxxxx"><label class="lbl">'+t("area")+'</label><input class="f" id="ar" placeholder="'+t("area")+'"><label class="lbl">'+t("addr")+'</label><textarea class="f" id="ad" rows="2" placeholder="'+t("addrPh")+'"></textarea>';
+ h+='<h3 style="margin-top:6px">'+t("dm")+'</h3>';
+ h+='<div class="opt'+(deliv=="normal"?" on":"")+'" onclick="setDeliv(\'normal\')"><input type="radio" name="dv" '+(deliv=="normal"?"checked":"")+'><div><b>'+dv("normal").name+'</b><small>'+dv("normal").win+' • '+dv("normal").fee+'</small></div></div>';
+ h+='<div class="opt'+(deliv=="fast"?" on":"")+'" onclick="setDeliv(\'fast\')"><input type="radio" name="dv" '+(deliv=="fast"?"checked":"")+'><div><b>'+dv("fast").name+'</b><small>'+dv("fast").win+' • '+dv("fast").fee+'</small></div></div>';
+ h+='<div class="eta"><b>'+t("etaL")+' '+d.win+'</b><small>'+t("etaN")+'</small></div>';
+ h+='<label class="lbl">'+t("notes")+'</label><input class="f" id="nt" placeholder="'+t("notesPh")+'"></div>';
+ h+='<div class="box"><h3>'+t("summary")+'</h3>'+(ks.map(function(k){return '<div class="row"><span class="n">'+nm(byId(k))+'</span><b>× '+cart[k]+'</b></div>'}).join('')||'<p>'+t("empty")+'</p>');
+ h+='<div class="row" style="border:0"><span class="n">'+t("pay")+'</span><b>'+t("payV")+'</b></div>';
+ h+=orderSummaryBox();
+ h+='<p class="note">'+t("coNote")+'</p>';
+ h+='<button class="btn block" style="margin-top:8px" onclick="submitOrder()">'+t("place")+'</button>';
+ h+='<p class="note" style="text-align:center">'+t("waHint")+'</p></div></section></div>';
+ return h}
+function orderSummaryBox(){
+ var ks=Object.keys(cart);if(!ks.length)return "";
+ var cats={};ks.forEach(function(k){cats[byId(k).c]=true});
+ var parts=[];
+ parts.push(L==="ar"?"طلبك يحتوي "+ks.length+" منتج من "+Object.keys(cats).length+" قسم.":"Your order has "+ks.length+" items from "+Object.keys(cats).length+" categories.");
+ var hone=ks.filter(function(k){return byId(k).c==="honey"});
+ var spic=ks.filter(function(k){return byId(k).c==="spice"||byId(k).c==="herb"});
+ if(hone.length&&spic.length)parts.push(L==="ar"?"عسل مع بهارات أو أعشاب: تشكيلة متكاملة للمطبخ والضيافة.":"Honey with spices or herbs: a complete kitchen and hosting mix.");
+ else if(hone.length)parts.push(L==="ar"?"اختيار عسلي: يُحفظ بعيداً عن الشمس.":"A honey pick: store it away from sunlight.");
+ else if(spic.length)parts.push(L==="ar"?"بهارات وأعشاب: تُحفظ في مكان جاف.":"Spices and herbs: keep them dry.");
+ if(deliv==="fast")parts.push(L==="ar"?"اخترت التوصيل السريع، والموعد يُؤكد عبر واتساب.":"You chose express delivery; the slot is confirmed on WhatsApp.");
+ parts.push(L==="ar"?"السعر النهائي يُؤكد عبر واتساب.":"The final price is confirmed on WhatsApp.");
+ return '<div class="advres" style="margin:12px 0"><h4>'+(L==="ar"?"ملخص ذكي للطلب":"Smart order summary")+'</h4><p style="margin:0">'+parts.join(" ")+'</p></div>'}
+function about(){
+ return '<div class="wrap"><h2 class="s">'+t("about")+'</h2><section class="about"><img src="23-s-honey-sidr.jpg" alt=""><div><h2 style="color:var(--g);font-size:32px;margin:0 0 10px">'+t("aboutH")+'</h2><p style="font-size:17px">'+t("aboutP1")+'</p><p style="font-size:16px">'+t("aboutP2")+'</p><a class="btn" onclick="wa(true)">'+t("contact")+' ‹</a></div></section>'+
+ '<section class="stats"><div><span>⌂</span>'+t("f4")+'</div><div><span>⏱</span>'+t("f1")+'</div><div><span>☎</span>'+t("f3")+'</div></section>'+
+ '<h2 class="s">'+t("regions")+'</h2><p class="sub">'+t("regionsSub")+'</p><section class="blog"><div class="post"><img src="22-s-fenugreek.jpg" alt=""><div><b>'+(L==="ar"?"حضرموت":"Hadramout")+'</b><p class="note">'+(L==="ar"?"عسل السدر ومنتجات الوادي.":"Sidr honey and valley products.")+'</p></div></div><div class="post"><img src="18-yemeni-coffee.png" alt=""><div><b>'+(L==="ar"?"المرتفعات":"The highlands")+'</b><p class="note">'+(L==="ar"?"البن والقهوة اليمنية.":"Yemeni coffee beans.")+'</p></div></div><div class="post"><img src="10-s-chillies.jpg" alt=""><div><b>'+(L==="ar"?"الأسواق":"The markets")+'</b><p class="note">'+(L==="ar"?"البهارات والأعشاب.":"Spices and herbs.")+'</p></div></div></section></div>'}
+function blog(){
+ return '<div class="wrap"><h2 class="s">'+t("blogT")+'</h2><p class="sub">'+t("blogSub")+'</p><section class="blog">'+
+ '<div class="post"><img src="10-s-chillies.jpg" alt=""><div><b>'+(L==="ar"?"فوائد البهارات اليمنية":"Yemeni spices")+'</b><p class="note">'+(L==="ar"?"معلومات عامة عن استخدام البهارات في المطبخ اليمني.":"General notes on using spices in Yemeni cooking.")+'</p></div></div>'+
+ '<div class="post"><img src="23-s-honey-sidr.jpg" alt=""><div><b>'+(L==="ar"?"أسرار العسل الطبيعي":"All about natural honey")+'</b><p class="note">'+(L==="ar"?"كيف يُحفظ العسل ويُستخدم.":"How honey is stored and used.")+'</p></div></div>'+
+ '<div class="post"><img src="7-s-kbous-coffee.jpg" alt=""><div><b>'+(L==="ar"?"قهوة يمنية .. نكهة لا تُنسى":"Yemeni coffee")+'</b><p class="note">'+(L==="ar"?"طرق تحضير القهوة اليمنية.":"Ways to brew Yemeni coffee.")+'</p></div></div></section>'+
+ '<p class="note" style="text-align:center;margin-top:18px">'+t("blogD")+'</p></div>'}
+var ING=[{id:"h3",w:3,s:3,f:0,t:2},{id:"h1",w:2,s:4,f:0,t:2},{id:"h2",w:2,s:4,f:0,t:2},{id:"h5",w:3,s:3,f:0,t:3},{id:"fenu",w:4,s:0,f:1,t:3},{id:"chili",w:4,s:0,f:1,t:4},{id:"garlic",w:4,s:0,f:1,t:4},{id:"raisin",w:1,s:4,f:1,t:1},{id:"kbous",w:2,s:1,f:2,t:3},{id:"tea",w:2,s:1,f:2,t:2},{id:"leaves",w:1,s:0,f:4,t:2},{id:"corn",w:1,s:2,f:1,t:1},{id:"oil",w:2,s:0,f:2,t:2},{id:"milk",w:1,s:3,f:1,t:1}];
+var picked={},roast="med";
+var ROAST={light:{w:-1,s:0,f:1,t:-1},med:{w:0,s:0,f:0,t:0},dark:{w:1,s:0,f:-1,t:1}};
+var ROASTL={ar:{light:"تحميص خفيف",med:"تحميص متوسط",dark:"تحميص غامق"},en:{light:"Light roast",med:"Medium roast",dark:"Dark roast"}};
+function roastName(k){return ROASTL[L][k]}
+function ingById(id){return P.filter(function(p){return p.id==id})[0]}
+function labToggle(id){if(picked[id])delete picked[id];else{if(Object.keys(picked).length>=5){toast(t("maxI"));return}picked[id]=true}render(true)}
+function labCalc(){
+ var ks=Object.keys(picked);if(!ks.length)return null;
+ var w=0,s=0,f=0,t2=0,n=0;
+ ks.forEach(function(k){var m=ING.filter(function(x){return x.id==k})[0];if(m){w+=m.w;s+=m.s;f+=m.f;t2+=m.t;n++}});
+ var r=ROAST[roast];
+ var cap=function(x){return Math.max(5,Math.min(100,Math.round(x)))};
+ return {warmth:cap((w/n+r.w)*20),sweet:cap((s/n+r.s)*20),fresh:cap((f/n+r.f)*20),strength:cap((t2/n+r.t)*20),n:n}
+}
+function labText(r){
+ var ar=(L==="ar");
+ var tone=r.warmth>=r.fresh?(ar?"دافئة":"warm"):(ar?"منعشة":"fresh");
+ var sw=r.sweet>=60?(ar?"بحلاوة واضحة":"clearly sweet"):(r.sweet>=35?(ar?"بحلاوة معتدلة":"mildly sweet"):(ar?"بدون حلاوة":"not sweet"));
+ var use=r.warmth>=60?(ar?"مناسبة للمشروبات الساخنة والطبخ":"good for hot drinks and cooking"):(r.fresh>=55?(ar?"مناسبة للنقع والمشروبات الباردة":"good for infusions and cold drinks"):(ar?"مناسبة للاستخدام اليومي":"good for everyday use"));
+ if(ar)return "خلطة "+tone+" "+sw+"، "+use+"، بدرجة "+roastName(roast)+".";
+ return "A "+tone+" blend, "+sw+", "+use+", "+roastName(roast).toLowerCase()+"."}
+function lab(){
+ var r=labCalc();
+ var h='<div class="wrap"><h2 class="s">'+t("lab")+'</h2><p class="sub">'+t("labNote")+'</p><section class="lab">';
+ h+='<div class="box"><h3>'+t("ings")+'</h3><div class="ings">'+ING.map(function(m){var p=ingById(m.id);if(!p)return"";return '<div class="ing'+(picked[m.id]?" on":"")+'" onclick="labToggle(\''+m.id+'\')"><img src="'+img(p)+'" alt=""><span>'+nm(p)+'</span></div>'}).join('')+'</div>';
+ h+='<h3 style="margin-top:14px">'+(L==="ar"?"درجة التحميص":"Roast level")+'</h3><div class="chips">'+["light","med","dark"].map(function(k){return '<button class="chip'+(roast==k?" on":"")+'" onclick="roast=\''+k+'\';render(true)">'+roastName(k)+'</button>'}).join('')+'</div>';
+ h+='<label class="lbl" style="margin-top:10px">'+(L==="ar"?"اسم الخلطة":"Blend name")+'</label><input class="f" id="bname" placeholder="'+t("bname")+'">';
+ h+='<button class="btn block" onclick="labSave()">'+t("saveB")+'</button><a class="btn ghost block" style="margin-top:8px" href="#/adv">'+t("tryAdv")+'</a></div>';
+ h+='<div class="box"><h3>'+t("result")+'</h3>';
+ if(!r){h+='<p class="note">'+t("notChosen")+'</p>'}
+ else{
+  h+='<p style="font-weight:700;color:var(--g)">'+Object.keys(picked).map(function(k){return nm(ingById(k))}).join(" + ")+' — '+roastName(roast)+'</p>';
+  [["warmth",r.warmth],["sweet",r.sweet],["fresh",r.fresh],["strength",r.strength]].forEach(function(x){h+='<div class="meter"><b><span>'+t(x[0])+'</span><span>'+x[1]+'%</span></b><div class="bar"><i style="width:'+x[1]+'%"></i></div></div>'});
+  h+='<div class="advres"><h4>'+t("bdesc")+'</h4><p style="margin:0">'+labText(r)+'</p><p class="note">'+t("bq")+'</p><a class="btn gold" style="margin-top:8px" onclick="wa(true)">'+t("orderWa")+'</a></div>';
+ }
+ h+='<div class="saved" id="savedBox"></div></div></section></div>';
+ return h}
+function labSave(){
+ var r=labCalc();if(!r){toast(t("tPick"));return}
+ var el=document.getElementById("bname");
+ var name=(el&&el.value.trim())||t("bdef");
+ var list=JSON.parse(localStorage.getItem("blendsV1")||"[]");
+ list.unshift({n:name,ids:Object.keys(picked),roast:roast,txt:labText(r),d:new Date().toLocaleDateString(L==="ar"?"ar-EG":"en-GB")});
+ localStorage.setItem("blendsV1",JSON.stringify(list.slice(0,20)));
+ toast(t("tSaved"));render(true);showSaved()}
+function showSaved(){
+ var box=document.getElementById("savedBox");if(!box)return;
+ var list=JSON.parse(localStorage.getItem("blendsV1")||"[]");
+ if(!list.length){box.innerHTML='<p class="note">'+t("noB")+'</p>';return}
+ box.innerHTML='<h4 style="margin:0 0 8px;color:var(--g)">'+t("myB")+'</h4>'+list.map(function(b,i){return '<div class="bl"><span><b>'+b.n+'</b><br><small>'+b.txt+'</small></span><button class="x" onclick="blDel('+i+')">✕</button></div>'}).join('')}
+function blDel(i){var list=JSON.parse(localStorage.getItem("blendsV1")||"[]");list.splice(i,1);localStorage.setItem("blendsV1",JSON.stringify(list));showSaved()}
+var advGoal="warm",advTaste="mild",advText="",advOut="";
+var GOALS=[["warm","g_warm"],["digest","g_digest"],["energy","g_energy"],["host","g_host"],["breakfast","g_breakfast"]];
+var TASTES=[["mild","t_mild"],["sweet","t_sweet"],["hot","t_hot"]];
+var RECIPES={warm:{mild:["h3","fenu"],sweet:["h3","h1"],hot:["h3","chili"]},digest:{mild:["fenu","leaves"],sweet:["h1","fenu"],hot:["chili","garlic"]},energy:{mild:["kbous","h3"],sweet:["kbous","h1"],hot:["kbous","chili"]},host:{mild:["tea","raisin"],sweet:["h3","raisin"],hot:["tea","chili"]},breakfast:{mild:["milk","corn"],sweet:["h1","milk"],hot:["garlic","oil"]}};
+var STEPS={warm:{ar:"سخّني كوب ماء أو حليب، أضيفي ملعقة صغيرة من الخلطة، واتركيه ٥ دقائق قبل الشرب.",en:"Heat a cup of water or milk, add a teaspoon of the blend and let it sit for 5 minutes."},
+digest:{ar:"أضيفي رشة من الخلطة إلى ماء دافئ بعد الأكل، أو استخدميها في مرق الشوربة.",en:"Add a pinch to warm water after a meal, or use it in soup stock."},
+energy:{ar:"أضيفي الخلطة إلى القهوة أو الشاي أثناء التحضير، أو استخدميها في وجبة الصباح.",en:"Add the blend to coffee or tea while brewing, or use it at breakfast."},
+host:{ar:"حضّري دلة شاي أو قهوة وأضيفي الخلطة، وقدّميها مع التمر أو الزبيب.",en:"Brew a pot of tea or coffee with the blend and serve with dates or raisins."},
+breakfast:{ar:"اخلطي المكونات مع الحليب أو الزبادي، أو استخدميها مع الخبز وزيت الزيتون.",en:"Mix with milk or yoghurt, or serve with bread and olive oil."}};
+function advSet(k,v){if(k=="goal")advGoal=v;else advTaste=v;advOut="";render(true)}
+function ruleAdvise(txt){
+ var s=(txt||"").toLowerCase();
+ var g="warm",ta="mild";
+ if(/برد|زكام|شتا|cold|winter|flu/.test(s))g="warm";
+ else if(/هضم|معدة|أكل|digest|stomach|meal/.test(s))g="digest";
+ else if(/طاقة|نشاط|صباح|energy|morning/.test(s))g="energy";
+ else if(/ضيافة|ضيوف|قهوة|شاي|guest|coffee|tea/.test(s))g="host";
+ else if(/فطور|breakfast/.test(s))g="breakfast";
+ if(/حلو|sweet|عسل|honey/.test(s))ta="sweet";
+ else if(/حار|hot|spicy|فلفل|pepper/.test(s))ta="hot";
+ return {g:g,ta:ta}}
+function advRun(){
+ var txt=document.getElementById("atxt")?document.getElementById("atxt").value:"";
+ var r=ruleAdvise(txt||t(advGoal));
+ advGoal=r.g;advTaste=r.ta;advText=txt;
+ advOut="";
+ render(true);
+}
+function advBox(){
+ var ids=RECIPES[advGoal][advTaste].filter(function(i){return byId(i)});
+ var names=ids.map(function(i){return nm(byId(i))});
+ var ar=(L==="ar");
+ return '<div class="advres"><h4>'+t("sugg")+'</h4><p style="margin:0 0 6px;font-weight:700;color:var(--g)">'+names.join(" + ")+'</p><p style="margin:0 0 6px">'+STEPS[advGoal][L==="ar"?"ar":"en"]+'</p><ol>'+ids.map(function(i){return '<li>'+nm(byId(i))+' — '+t("addItem")+'</li>'}).join('')+'</ol><p class="note">'+t("advNote")+'</p><a class="btn gold" style="margin-top:8px" onclick="wa(true)">'+t("orderWa")+'</a></div>'}
+function adv(){
+ var h='<div class="wrap"><h2 class="s">'+t("adv")+'</h2><p class="sub">'+t("advSub")+'</p><section class="two"><div class="box"><h3>'+(L==="ar"?"اوصفي اللي تبينه":"Describe what you want")+'</h3><textarea class="f" id="atxt" rows="3" placeholder="'+(L==="ar"?"مثال: أبي شي دافئ للبرد ومشروب قبل النوم":"e.g. something warm for a cold evening")+'"></textarea><button class="btn block" onclick="advRun()">'+(L==="ar"?"اقترحي لي":"Suggest for me")+'</button>';
+ h+='<h3 style="margin-top:16px">'+t("occ")+'</h3><div class="chips">'+GOALS.map(function(g){return '<button class="chip'+(advGoal==g[0]?" on":"")+'" onclick="advSet(\'goal\',\''+g[0]+'\')">'+t(g[1])+'</button>'}).join('')+'</div>';
+ h+='<h3 style="margin-top:12px">'+t("taste")+'</h3><div class="chips">'+TASTES.map(function(x){return '<button class="chip'+(advTaste==x[0]?" on":"")+'" onclick="advSet(\'taste\',\''+x[0]+'\')">'+t(x[1])+'</button>'}).join('')+'</div>';
+ h+='<p class="note">'+t("advNote")+'</p></div><div class="box"><h3>'+t("sugg")+'</h3>'+advBox()+'</div></section></div>';
+ return h}
+function gv(i){var e=document.getElementById(i);return e?e.value:""}
+function orderId(){var d=new Date();return "SY-"+d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+Math.random().toString(36).slice(2,6).toUpperCase()}
+function submitOrder(){
+ var ks=Object.keys(cart);
+ if(!ks.length){toast(t("tEmpty"));return}
+ var id=orderId(),d=dv(deliv);
+ var lines=ks.map(function(k){return "- "+nm(byId(k))+" × "+cart[k]});
+ var nmv=gv("nm"),ph=gv("ph"),ar=gv("ar"),ad=gv("ad"),nt=gv("nt");
+ var msg=t("waOrder")+"\n"+lines.join("\n")+"\n"+t("waName")+" "+nmv+"\n"+t("waPhone")+" "+ph+"\n"+t("waArea")+" "+ar+"\n"+t("waAddr")+" "+ad+"\n"+t("waDeliv")+" "+d.name+" ("+d.win+")\n"+t("waNotes")+" "+nt+"\n"+t("waId")+" "+id+"\n"+t("waConfirm");
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+ if(SHEET_URL){
+  var payload={orderId:id,time:new Date().toISOString(),name:nmv,phone:ph,area:ar,address:ad,delivery:d.name,eta:d.win,items:lines.join(" | "),totalQty:ks.reduce(function(a,k){return a+cart[k]},0),notes:nt,price:""};
+  try{fetch(SHEET_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)}).catch(function(){})}catch(e){}
+ }
+ toast(t("tReady"))}
+function wa(general){var m;
+ if(general){m=t("waMsg")}
+ else{var l=[];for(var k in cart)l.push("- "+nm(byId(k))+" × "+cart[k]);
+  if(!l.length){toast(t("tEmpty"));return}
+  m=t("waOrder")+"\n"+l.join("\n")+"\n"+t("waName")+" "+gv("nm")+"\n"+t("waPhone")+" "+gv("ph")+"\n"+t("waArea")+" "+gv("ar")+"\n"+t("waAddr")+" "+gv("ad")+"\n"+t("waConfirm")}
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank")}
+function render(keep){
+ var r=(location.hash||"#/").split("/"),v=r[1]||"",h="",on="home";
+ if(v=="shop"){h=shop(r[2]);on="shop"}else if(v=="p"){h=detail(r[2])}
+ else if(v=="cart"){h=cartV()}else if(v=="checkout"){h=checkout()}
+ else if(v=="lab"){h=lab();on="lab"}else if(v=="adv"){h=adv()}
+ else if(v=="about"){h=about();on="about"}else if(v=="blog"){h=blog();on="blog"}
+ else{h=home()}
+ document.getElementById("app").innerHTML=h;
+ document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.dataset.r==on)});
+ if(v=="lab")showSaved();
+ if(!keep)window.scrollTo(0,0);
+ clearInterval(timer);if(document.querySelector(".slide"))timer=setInterval(function(){showS(si+1)},6000)}
+window.addEventListener("hashchange",function(){render()});
+function boot(){
+ document.documentElement.lang=L;document.documentElement.dir=(L==="ar"?"rtl":"ltr");
+ document.documentElement.dataset.theme=TH;
+ var nv=document.getElementById("nav");
+ if(nv){nv.innerHTML='<a href="#/" data-r="home">'+t("home")+'</a><a href="#/shop" data-r="shop">'+t("shop")+'</a><a href="#/lab" data-r="lab">'+t("lab")+'</a><a href="#/adv">'+t("adv")+'</a><a href="#/about" data-r="about">'+t("about")+'</a><a href="#/blog" data-r="blog">'+t("blog")+'</a>'}
+ var q=document.getElementById("q");if(q)q.placeholder=t("search");
+ var tb=document.querySelector(".top");if(tb){tb.innerHTML='<span><b>❦</b> '+t("t1")+'</span><span>⌖ '+t("t2")+'</span><span>⏱ '+t("t3")+'</span>'}
+ var nt=document.getElementById("notice");if(nt)nt.textContent=t("notice");
+ var ft=document.getElementById("foot");if(ft){ft.innerHTML='<div><b>'+t("fAbout")+'</b>'+t("fAboutP")+'<br>'+t("f4")+'<br><a onclick="wa(true)">WhatsApp +971 58 258 2004</a></div><div><b>'+t("fLinks")+'</b><a href="#/shop">'+t("shop")+'</a><a href="#/lab">'+t("lab")+'</a><a href="#/adv">'+t("adv")+'</a><a href="#/about">'+t("about")+'</a><a href="#/blog">'+t("blog")+'</a></div><div><b>'+t("fOrder")+'</b><a onclick="wa(true)">'+t("f3")+'</a><a>'+t("f1")+'</a><a>'+t("fPay")+'</a></div>'}
+ var fb=document.getElementById("fbot");if(fb)fb.textContent=t("rights");
+ var wf=document.getElementById("waFloat");if(wf)wf.innerHTML='✆ '+t("waF");
+ setToggles();save();render()}
+boot();
+</script></body></html>
