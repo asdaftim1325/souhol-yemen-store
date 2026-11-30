@@ -1,1 +1,234 @@
-<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مطحنة سهول اليمن</title><script>location.replace('./4-index.html'+location.search+location.hash)</script><a href="./4-index.html">افتح متجر مطحنة سهول اليمن</a></html>
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مطحنة سهول اليمن</title>
+<style>
+:root{--g:#1B3D1F;--g2:#2d5a32;--gold:#D4AF37;--cream:#FAF9F6;--br:#5B3A29;--line:#ece4d0;--soft:#f6f1e4}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--cream);color:var(--br);line-height:1.6}
+a{color:inherit;text-decoration:none;cursor:pointer}
+img{max-width:100%}
+.top{background:var(--g);color:#fff;font-size:13px;padding:6px 5vw;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top b{color:var(--gold)}
+header{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:8px 5vw;gap:18px;position:sticky;top:0;z-index:20}
+header .logo{height:70px}
+nav{display:flex;gap:26px;font-weight:bold;color:var(--br)}
+nav a.on{color:var(--g);border-bottom:2px solid var(--g)}
+.hd{display:flex;align-items:center;gap:12px}
+.search{display:flex;align-items:center;border:1px solid var(--line);border-radius:30px;background:var(--cream);padding:0 14px;min-width:240px}
+.search input{border:0;background:none;padding:9px 6px;font:inherit;width:100%;outline:0;color:var(--br)}
+.cartbtn{font-size:13px;font-weight:bold;position:relative;background:var(--g);color:#fff;border:0;border-radius:24px;padding:0 16px;height:42px;cursor:pointer}
+.cartbtn i{position:absolute;top:-4px;inset-inline-start:-4px;background:var(--gold);color:var(--g);font-style:normal;font-size:12px;font-weight:bold;border-radius:50%;width:19px;height:19px;line-height:19px;text-align:center}
+.sample{background:#fff3cd;color:#664d03;text-align:center;padding:5px 5vw;font-size:12px;border-bottom:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:30px;padding:11px 30px;font:inherit;font-weight:bold;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--g)}.btn.light{background:var(--cream);color:var(--g)}
+.btn.sm{padding:8px 16px;font-size:14px;width:100%}
+.leaf{color:var(--g)}
+h2.s{text-align:center;color:var(--g);font-size:28px;margin:34px 0 18px;display:flex;align-items:center;justify-content:center;gap:14px}
+h2.s:before,h2.s:after{content:"";height:1px;width:90px;background:var(--gold)}
+/* hero slider */
+.slider{position:relative;margin:0 5vw;border-radius:20px;overflow:hidden;min-height:420px;background:#2a1a10}
+.slide{display:none;position:relative;min-height:420px;align-items:center;color:#fff}
+.slide.on{display:flex}
+.slide .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.slide:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#173519,#2d5a32 65%,#3d6b3c);z-index:1}
+.slide .ph{position:absolute;z-index:2;inset-inline-end:6vw;top:24px;bottom:24px;height:calc(100% - 48px);aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:3px solid var(--gold);box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.slide .bg{display:none}
+.slide .tx{position:relative;z-index:3;padding:30px 6vw;max-width:560px}
+.slide small{color:var(--gold);font-size:22px}
+.slide h1{font-size:60px;line-height:1.15;margin:0 0 8px}
+.slide p{font-size:20px;margin:0 0 16px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(27,61,31,.85);color:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:20px;cursor:pointer}
+.arrow.l{left:14px}.arrow.r{right:14px}
+.dots{position:absolute;bottom:12px;left:0;right:0;text-align:center;z-index:3}
+.dots span{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fff;margin:0 4px;opacity:.6;cursor:pointer}
+.dots span.on{background:var(--gold);width:26px;border-radius:6px;opacity:1}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-24px 7vw 0;position:relative;z-index:4}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;font-weight:bold;color:var(--g);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.feat span{display:block;font-size:22px;color:var(--gold)}
+/* circle cats */
+.cats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;padding:6px 5vw}
+.cat{text-align:center;font-weight:bold;color:var(--br);width:120px}
+.cat .c{width:104px;height:104px;border-radius:50%;margin:0 auto 8px;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 2px var(--gold),0 8px 16px rgba(0,0,0,.08);background:var(--soft)}
+.cat .c img{width:100%;height:100%;object-fit:cover}
+/* promo banners */
+.promos{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 5vw}
+.promo{border-radius:18px;color:#fff;min-height:190px;display:flex;align-items:center;justify-content:space-between;padding:20px 28px;position:relative;overflow:hidden}
+.promo.a{background:linear-gradient(270deg,#1B3D1F,#2d5a32)}
+.promo.b{background:linear-gradient(270deg,#5B3A29,#7a4e36)}
+.promo h3{font-size:28px;margin:0;color:var(--gold)}
+.promo p{margin:4px 0 12px}
+.promo img{height:170px;width:170px;object-fit:cover;border-radius:50%;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+/* product cards */
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:0 5vw}
+.grid.four{grid-template-columns:repeat(3,1fr)}
+.p{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:center;position:relative}
+.p .im{aspect-ratio:1/1;overflow:hidden;cursor:pointer;background:var(--soft)}
+.p .im img{width:100%;height:100%;object-fit:cover}
+.p .in{padding:10px 10px 12px}
+.p b{display:block;color:var(--g);font-size:16px;cursor:pointer}
+.p .pr{font-size:12.5px;color:#8a7a6a;margin:2px 0 8px}
+.p .heart{position:absolute;top:8px;inset-inline-start:8px;background:#fff;border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;color:var(--br)}
+.p .new{position:absolute;top:8px;inset-inline-end:8px;background:var(--g);color:#fff;font-size:12px;border-radius:6px;padding:0 8px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px 5vw 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.trust div{text-align:center;font-size:14px;font-weight:bold;color:var(--g)}
+.trust span{display:block;color:var(--gold);font-size:22px}
+/* shop */
+.shop{display:grid;grid-template-columns:230px 1fr;gap:22px;padding:0 5vw}
+.side{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;align-self:start}
+.side h4{margin:0 0 8px;color:var(--g)}
+.side label{display:block;padding:4px 0;cursor:pointer}
+.side hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+/* detail */
+.crumb{padding:12px 5vw;color:#8a7a6a;font-size:14px}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:0 5vw}
+.det .big{border-radius:16px;overflow:hidden;aspect-ratio:1/1;border:1px solid var(--line)}
+.det .big img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px;margin-top:10px}
+.thumbs img{width:76px;height:76px;object-fit:cover;border-radius:10px;border:2px solid var(--line);cursor:pointer}
+.det h1{color:var(--g);font-size:34px;margin:0}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:30px;background:#fff}
+.qty button{background:none;border:0;font-size:20px;width:40px;height:40px;cursor:pointer;color:var(--g)}
+.qty span{min-width:30px;text-align:center;font-weight:bold}
+.tabs{display:flex;gap:8px;margin:26px 5vw 0}
+.tabs span{padding:8px 22px;border-radius:10px 10px 0 0;background:var(--soft);font-weight:bold}
+.tabs span.on{background:var(--gold);color:var(--g)}
+.tabbox{margin:0 5vw;background:#fff;border:1px solid var(--line);padding:18px;border-radius:0 0 14px 14px}
+/* cart / checkout */
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;padding:0 5vw}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.box h3{margin:0 0 12px;color:var(--g)}
+.row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.row .n{flex:1;font-weight:bold;color:var(--g)}
+.row .x{background:none;border:0;color:#a33;cursor:pointer;font-size:18px}
+input.f,textarea.f{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit;margin-bottom:10px;background:var(--cream);color:var(--br)}
+.note{font-size:13px;color:#8a7a6a}
+/* about + blog */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:0 5vw;align-items:center}
+.about img{border-radius:200px 200px 16px 16px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 5vw 0}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;font-weight:bold;color:var(--g)}
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 5vw}
+.post{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.post img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.post div{padding:12px}
+.post b{color:var(--g)}
+footer{background:var(--g);color:#fff;margin-top:40px;padding:26px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--gold)}
+.wa{position:fixed;bottom:18px;inset-inline-start:18px;background:#25D366;color:#fff;border:0;border-radius:40px;padding:12px 20px;font:inherit;font-weight:bold;cursor:pointer;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;padding:10px 22px;border-radius:30px;z-index:40;display:none}
+@media(max-width:800px){
+ nav{display:none}.search{min-width:0;flex:1}header .logo{height:52px}
+ .slide h1{font-size:36px}.slide{min-height:420px;align-items:flex-start}.slide .ph{top:auto;bottom:16px;height:150px;inset-inline-end:50%;transform:translateX(50%);aspect-ratio:16/9}.slide .tx{padding-bottom:180px}.slider{min-height:340px;margin:0 4vw}
+ .feat{grid-template-columns:repeat(2,1fr);margin:-18px 4vw 0}
+ .promos,.det,.two,.about,.blog{grid-template-columns:1fr}
+ .grid,.grid.four{grid-template-columns:repeat(2,1fr);gap:10px}
+ .shop{grid-template-columns:1fr}
+ .trust,.stats{grid-template-columns:repeat(2,1fr)}
+ .promo img{height:110px;width:110px}.cats{gap:14px}.cat{width:88px;font-size:13px}.cat .c{width:80px;height:80px}
+ .top{font-size:11px}
+}
+</style></head><body>
+<div class="top"><span><b>❦</b> جودة يمنية .. بطابع أصيل</span><span>التوصيل متاح ٢٤ ساعة | أبوظبي - بني ياس سنتر</span></div>
+<header>
+ <a href="#/"><img class="logo" src="5-logo.png" alt="مطحنة سهول اليمن"></a>
+ <nav id="nav"><a href="#/" data-r="home">الرئيسية</a><a href="#/shop" data-r="shop">المتجر</a><a href="#/about" data-r="about">من نحن</a><a href="#/blog" data-r="blog">المدونة</a><a href="#contact" onclick="wa(true)">تواصل معنا</a></nav>
+ <div class="hd"><div class="search"><input id="q" placeholder="ابحث عن منتج..." oninput="doSearch(this.value)"></div><button class="cartbtn" onclick="location.hash='#/cart'">السلة<i id="cc">0</i></button></div>
+</header>
+<div class="sample">نسخة تصميم مبدئية: صور المنتجات معاد تصويرها بالذكاء الاصطناعي من صور المحل، ولا توجد أسعار معتمدة. السعر والتوفر يتأكدان عبر واتساب.</div>
+<main id="app"></main>
+<footer><div><b>مطحنة سهول اليمن</b><br>أبوظبي - بني ياس سنتر</div><div>واتساب: <span dir="ltr">+971 58 258 2004</span></div><div>جودة يمنية .. بطابع أصيل</div></footer>
+<button class="wa" onclick="wa(true)">واتساب تواصل معنا</button>
+<div class="toast" id="toast"></div>
+<script>
+var WA="971582582004"; // Business WhatsApp order number, confirmed by the owner
+var CAT={honey:"العسل",spice:"البهارات",coffee:"القهوة",herb:"أعشاب طبيعية",mill:"منتجات المطحنة"};
+var P=[
+ {id:"kbous",n:"قهوة الكبوس 250 غ",c:"coffee",i:"kbous-coffee",d:"بن يمني بعبوة الكبوس 250 غرام."},
+ {id:"tea",n:"شاي الكبوس",c:"coffee",i:"tea-tins",d:"شاي الكبوس بعبوته الأصلية."},
+ {id:"fenu",n:"حلبة الرجوي 500 غ",c:"herb",i:"fenugreek",d:"حلبة الرجوي عبوة 500 غرام."},
+ {id:"chili",n:"فلفل أحمر مجفف",c:"spice",i:"chillies",d:"فلفل أحمر مجفف."},
+ {id:"garlic",n:"ثوم بلدي",c:"spice",i:"garlic",d:"ثوم بلدي."},
+ {id:"leaves",n:"أوراق خضراء (الاسم يتأكد)",c:"herb",i:"leaves",d:"أوراق خضراء، اسم المنتج يتأكد من المحل."},
+ {id:"raisin",n:"زبيب",c:"mill",i:"raisins",d:"زبيب."},
+ {id:"fish",n:"سمك مجفف",c:"mill",i:"dried-fish",d:"سمك مجفف."},
+ {id:"dried",n:"مجففات (الاسم يتأكد)",c:"mill",i:"mushroom",d:"اسم المنتج يتأكد من المحل."},
+ {id:"corn",n:"ذرة حبوب",c:"mill",i:"corn",d:"ذرة حبوب."},
+ {id:"abu",n:"بسكويت أبو ولد",c:"mill",i:"abu-walad",d:"بسكويت ساندويش أبو ولد."},
+ {id:"h1",n:"عسل طبيعي",c:"honey",i:"honey-natural",d:"عسل طبيعي."},
+ {id:"h2",n:"عسل أبيض كيرغيز",c:"honey",i:"honey-kyrgyz",d:"عسل أبيض كيرغيز."},
+ {id:"h3",n:"عسل السدر",c:"honey",i:"honey-sidr",d:"عسل السدر."},
+ {id:"h4",n:"عسل سدر رقم ١",c:"honey",i:"honey-sidr1",d:"عسل سدر رقم ١."},
+ {id:"h5",n:"عسل سمرة",c:"honey",i:"honey-sumra",d:"عسل سمرة."},
+ {id:"oil",n:"زيت زيتون السنابل الذهبية",c:"mill",i:"olive-oil",d:"زيت زيتون السنابل الذهبية."},
+ {id:"milk",n:"حليب مبخّر الممتاز",c:"mill",i:"milk-almomtaz",d:"حليب مبخّر الممتاز."},
+ {id:"beans",n:"فاصوليا حمراء الهنا",c:"mill",i:"beans-alhana",d:"فاصوليا حمراء الهنا."},
+ {id:"tuna",n:"تونة الغويزي",c:"mill",i:"tuna-ghuwayzi",d:"تونة الغويزي."}];
+function byId(id){return P.filter(function(p){return p.id==id})[0]}
+var ASSET={"logo.png": "5-logo.png", "s-raisins.jpg": "6-s-raisins.jpg", "s-kbous-coffee.jpg": "7-s-kbous-coffee.jpg", "s-honey-sidr1.jpg": "8-s-honey-sidr1.jpg", "s-mushroom.jpg": "9-s-mushroom.jpg", "s-chillies.jpg": "10-s-chillies.jpg", "mandi-spice.png": "11-mandi-spice.png", "s-tea-tins.jpg": "12-s-tea-tins.jpg", "s-dried-fish.jpg": "13-s-dried-fish.jpg", "sidr-honey.png": "14-sidr-honey.png", "s-beans-alhana.jpg": "15-s-beans-alhana.jpg", "s-corn.jpg": "16-s-corn.jpg", "s-garlic.jpg": "17-s-garlic.jpg", "yemeni-coffee.png": "18-yemeni-coffee.png", "s-milk-almomtaz.jpg": "19-s-milk-almomtaz.jpg", "s-tuna-ghuwayzi.jpg": "20-s-tuna-ghuwayzi.jpg", "s-honey-natural.jpg": "21-s-honey-natural.jpg", "s-fenugreek.jpg": "22-s-fenugreek.jpg", "s-honey-sidr.jpg": "23-s-honey-sidr.jpg", "s-honey-kyrgyz.jpg": "24-s-honey-kyrgyz.jpg", "s-abu-walad.jpg": "25-s-abu-walad.jpg", "s-leaves.jpg": "26-s-leaves.jpg", "itr-herb.png": "27-itr-herb.png", "s-olive-oil.jpg": "28-s-olive-oil.jpg", "s-honey-sumra.jpg": "29-s-honey-sumra.jpg"};function img(p){return ASSET["s-"+p.i+".jpg"]}
+var cart=JSON.parse(localStorage.getItem("cartV2")||"{}");
+function save(){localStorage.setItem("cartV2",JSON.stringify(cart));var n=0;for(var k in cart)n+=cart[k];document.getElementById("cc").textContent=n}
+function toast(t){var e=document.getElementById("toast");e.textContent=t;e.style.display="block";setTimeout(function(){e.style.display="none"},1500)}
+function add(id,q){cart[id]=(cart[id]||0)+(q||1);save();toast("تمت الإضافة إلى السلة")}
+function setq(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();render()}
+function del(id){delete cart[id];save();render()}
+function card(p,isNew){return '<div class="p"><span class="heart">♡</span>'+(isNew?'<span class="new">جديد</span>':'')+'<div class="im" onclick="location.hash=\'#/p/'+p.id+'\'"><img src="'+img(p)+'" alt=""></div><div class="in"><b onclick="location.hash=\'#/p/'+p.id+'\'">'+p.n+'</b><div class="pr">السعر يتأكد عبر واتساب</div><button class="btn sm" onclick="add(\''+p.id+'\')">أضف إلى السلة</button></div></div>'}
+var slides=[
+ {bg:"23-s-honey-sidr.jpg",s:"مطحنة",h:"سهول اليمن",p:"للعسل والبهارات والقهوة الأصيلة",q:"نكهة يمنية أصيلة .. بجودة تثق بها"},
+ {bg:"22-s-fenugreek.jpg",s:"من رفوف المحل",h:"بهارات وأعشاب",p:"تشكيلة من المطحنة",q:"السعر والتوفر يتأكدان عبر واتساب"},
+ {bg:"7-s-kbous-coffee.jpg",s:"مجلس القهوة",h:"قهوة وشاي",p:"بن يمني بعبوات أصلية",q:"اطلبي عبر واتساب"}];
+var si=0,timer;
+function showS(n){si=(n+slides.length)%slides.length;document.querySelectorAll(".slide").forEach(function(e,k){e.classList.toggle("on",k==si)});document.querySelectorAll(".dots span").forEach(function(e,k){e.classList.toggle("on",k==si)})}
+function home(){
+ var h='<section class="slider">';
+ slides.forEach(function(s,k){h+='<div class="slide'+(k?'':' on')+'"><img class="ph" src="'+s.bg+'" alt=""><div class="tx"><small>'+s.s+'</small><h1>'+s.h+'</h1><p>'+s.p+'</p><p>'+s.q+'</p><a class="btn gold" href="#/shop">تسوق الآن ‹</a></div></div>'});
+ h+='<button class="arrow r" onclick="showS(si-1)">›</button><button class="arrow l" onclick="showS(si+1)">‹</button><div class="dots">'+slides.map(function(s,k){return '<span class="'+(k?'':'on')+'" onclick="showS('+k+')"></span>'}).join('')+'</div></section>';
+ h+='<section class="feat"><div><span>✓</span>اختياراتنا</div><div><span>❦</span>منتجات المطحنة</div><div><span>☎</span>الطلب عبر واتساب</div><div><span>⏱</span>التوصيل متاح ٢٤ ساعة</div></section>';
+ h+='<h2 class="s">أقسامنا</h2><section class="cats">'+[["honey","sidr-honey.png"],["coffee","yemeni-coffee.png"],["spice","mandi-spice.png"],["mill","s-olive-oil.jpg"],["herb","itr-herb.png"]].map(function(c){return '<a class="cat" href="#/shop/'+c[0]+'"><div class="c"><img src="'+ASSET[c[1]]+'" alt=""></div>'+CAT[c[0]]+'</a>'}).join('')+'</section>';
+ h+='<section class="promos" style="margin-top:26px"><div class="promo a"><div><h3>اختياراتنا</h3><p>تشكيلة من العسل والبهارات والقهوة</p><a class="btn light" href="#/about">تعرف علينا ‹</a></div><img src="7-s-kbous-coffee.jpg" alt=""></div><div class="promo b"><div><h3>نكهات أصيلة</h3><p>بهارات يمنية غنية بطعم فريد</p><a class="btn light" href="#/shop/spice">تسوق البهارات ‹</a></div><img src="11-mandi-spice.png" alt=""></div></section>';
+ h+='<h2 class="s">أبرز منتجاتنا</h2><section class="grid">'+["h3","kbous","chili","fenu","garlic"].map(function(i,k){return card(byId(i),k==0)}).join('')+'</section>';
+ h+='<section class="trust"><div><span>✓</span>تأكيد السعر والتوفر قبل التوصيل</div><div><span>☎</span>الطلب عبر واتساب</div><div><span>⌂</span>أبوظبي - بني ياس سنتر</div><div><span>❦</span>التوصيل متاح ٢٤ ساعة</div></section>';
+ return h}
+var filt={cat:{},q:""};
+function shop(c){
+ var sel=c?[c]:Object.keys(filt.cat).filter(function(k){return filt.cat[k]});
+ var list=P.filter(function(p){return (!sel.length||sel.indexOf(p.c)>-1)&&(!filt.q||p.n.indexOf(filt.q)>-1)});
+ var h='<h2 class="s">جميع المنتجات</h2><section class="shop"><aside class="side"><h4>تصفية المنتجات</h4><hr><h4>الفئة</h4>'+Object.keys(CAT).map(function(k){return '<label><input type="checkbox" '+(sel.indexOf(k)>-1?'checked':'')+' onchange="tg(\''+k+'\',this.checked)"> '+CAT[k]+'</label>'}).join('')+'<hr><a class="btn sm" style="text-align:center" href="#/shop" onclick="filt.cat={};filt.q=\'\'">إعادة ضبط</a></aside><div><div class="grid four" style="padding:0">'+(list.map(function(p){return card(p)}).join('')||'<p>لا نتائج</p>')+'</div></div></section>';
+ return h}
+function tg(k,v){filt.cat[k]=v;render()}
+function doSearch(v){filt.q=v;if(location.hash.indexOf("#/shop")!=0)location.hash="#/shop";else render(true)}
+var dq=1;
+function detail(id){
+ var p=byId(id);if(!p)return "";dq=1;
+ var same=P.filter(function(x){return x.c==p.c&&x.id!=id}).slice(0,3);
+ var h='<div class="crumb">الرئيسية / المتجر / '+p.n+'</div><section class="det"><div><div class="big"><img id="bigimg" src="'+img(p)+'" alt=""></div><div class="thumbs"><img src="'+img(p)+'" onclick="document.getElementById(\'bigimg\').src=this.src" alt="">'+same.map(function(s){return '<img src="'+img(s)+'" onclick="location.hash=\'#/p/'+s.id+'\'" alt="">'}).join('')+'</div></div><div><h1>'+p.n+'</h1><p class="note">'+CAT[p.c]+'</p><p style="font-size:20px;color:var(--g);font-weight:bold">السعر يتأكد عبر واتساب</p><p>'+p.d+'</p><div class="qty"><button onclick="dq=Math.max(1,dq-1);document.getElementById(\'dq\').textContent=dq">−</button><span id="dq">1</span><button onclick="dq++;document.getElementById(\'dq\').textContent=dq">+</button></div> <button class="btn" style="margin-inline-start:10px" onclick="add(\''+p.id+'\',dq)">أضف إلى السلة</button><div class="feat" style="margin:22px 0 0;grid-template-columns:repeat(3,1fr)"><div><span>✓</span>اختياراتنا</div><div><span>⏱</span>توصيل ٢٤ ساعة</div><div><span>☎</span>الطلب عبر واتساب</div></div></div></section><div class="tabs"><span class="on">الوصف</span><span>معلومات إضافية</span></div><div class="tabbox">'+p.d+' التوفر والسعر يتأكدان عبر واتساب قبل التوصيل.</div>';
+ return h}
+function cartV(){
+ var ks=Object.keys(cart);
+ var h='<h2 class="s">سلة الطلب</h2><section class="two"><div class="box"><h3>ملخص الطلب</h3>'+(ks.map(function(k){var p=byId(k);return '<div class="row"><button class="x" onclick="del(\''+k+'\')">✕</button><div class="qty"><button onclick="setq(\''+k+'\',-1)">−</button><span>'+cart[k]+'</span><button onclick="setq(\''+k+'\',1)">+</button></div><span class="n">'+p.n+'</span><img src="'+img(p)+'" alt=""></div>'}).join('')||'<p>السلة فارغة</p>')+'</div><div class="box"><h3>إتمام الطلب</h3><p class="note">لا يوجد دفع على الموقع. سيؤكد المحل التوفر والسعر عبر واتساب قبل التوصيل.</p><a class="btn" style="display:block;text-align:center" href="#/checkout">متابعة إلى بيانات التوصيل</a></div></section>';
+ return h}
+function checkout(){
+ var ks=Object.keys(cart);
+ return '<h2 class="s">إتمام الطلب</h2><section class="two"><div class="box"><h3>معلومات التوصيل</h3><input class="f" id="nm" placeholder="الاسم الكامل"><input class="f" id="ph" placeholder="رقم الجوال"><input class="f" id="ar" placeholder="المنطقة"><textarea class="f" id="ad" rows="2" placeholder="العنوان بالتفصيل"></textarea></div><div class="box"><h3>ملخص الطلب</h3>'+(ks.map(function(k){return '<div class="row"><span class="n">'+byId(k).n+'</span><b>× '+cart[k]+'</b></div>'}).join('')||'<p>السلة فارغة</p>')+'<h3 style="margin-top:14px">طريقة الطلب</h3><p>⦿ الطلب والتأكيد عبر واتساب (لا دفع على الموقع)</p><p class="note">يؤكد المحل السعر والتوفر قبل التوصيل.</p><button class="btn" style="width:100%" onclick="wa(false)">إتمام الطلب عبر واتساب</button></div></section>'}
+function about(){
+ return '<h2 class="s">من نحن</h2><section class="about"><img src="23-s-honey-sidr.jpg" alt=""><div><h2 style="color:var(--g);font-size:34px;margin:0">قصة سهول اليمن</h2><p style="font-size:18px">مطحنة سهول اليمن في أبوظبي، بني ياس سنتر. للعسل والبهارات والقهوة الأصيلة. جودة يمنية .. بطابع أصيل.</p><a class="btn" onclick="wa(true)">تواصل معنا</a></div></section><section class="stats"><div>أبوظبي - بني ياس سنتر</div><div>التوصيل متاح ٢٤ ساعة</div><div>الطلب عبر واتساب</div></section>'}
+function blog(){
+ return '<h2 class="s">مقالات ونصائح</h2><p class="note" style="text-align:center">عناوين تجريبية، المحتوى يُكتب لاحقا.</p><section class="blog"><div class="post"><img src="10-s-chillies.jpg" alt=""><div><b>فوائد البهارات اليمنية</b><br><a class="note">قراءة المزيد ‹</a></div></div><div class="post"><img src="23-s-honey-sidr.jpg" alt=""><div><b>أسرار العسل الطبيعي</b><br><a class="note">قراءة المزيد ‹</a></div></div><div class="post"><img src="7-s-kbous-coffee.jpg" alt=""><div><b>قهوة يمنية .. نكهة لا تُنسى</b><br><a class="note">قراءة المزيد ‹</a></div></div></section>'}
+function wa(general){var m;
+ if(general){m="السلام عليكم، أريد الاستفسار عن منتجات مطحنة سهول اليمن."}
+ else{var l=[];for(var k in cart)l.push("- "+byId(k).n+" × "+cart[k]);
+  if(!l.length){alert("السلة فارغة");return}
+  var g=function(i){var e=document.getElementById(i);return e?e.value:""};
+  m="السلام عليكم، أريد طلب:\n"+l.join("\n")+"\nالاسم: "+g("nm")+"\nالجوال: "+g("ph")+"\nالمنطقة: "+g("ar")+"\nالعنوان: "+g("ad")+"\nأرجو تأكيد التوفر والسعر قبل التوصيل."}
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank")}
+function render(keep){
+ var r=(location.hash||"#/").split("/"),v=r[1]||"",h="",on="home";
+ if(v=="shop"){h=shop(r[2]);on="shop"}else if(v=="p"){h=detail(r[2]);on="shop"}else if(v=="cart"){h=cartV()}else if(v=="checkout"){h=checkout()}else if(v=="about"){h=about();on="about"}else if(v=="blog"){h=blog();on="blog"}else{h=home()}
+ document.getElementById("app").innerHTML=h;
+ document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.dataset.r==on)});
+ if(!keep)window.scrollTo(0,0);
+ clearInterval(timer);if(document.querySelector(".slide"))timer=setInterval(function(){showS(si+1)},5000)}
+window.addEventListener("hashchange",function(){render()});
+save();render();
+</script></body></html>
